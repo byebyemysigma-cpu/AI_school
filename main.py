@@ -11,11 +11,9 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DOSSIER = os.path.join(BASE_DIR, "manuel_maths", "pages")
 pytesseract.pytesseract.tesseract_cmd = r"C:\Tesseract"
 
-image = Image.open(r"C:\Users\Polyana_Grimblatt\OneDrive - PLEASURE TREND LIMITED\Desktop\IA_school\manuel_maths\pages\50-59\test.jpg")
 
-texte = pytesseract.image_to_string(image)
 
-print(texte)
+
 
 def lire_pages():
     exercices = []
