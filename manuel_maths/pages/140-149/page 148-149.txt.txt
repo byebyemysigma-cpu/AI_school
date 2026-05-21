@@ -1,114 +1,35 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+146-147
+Objectif de la page :
+ Découvrir différentes méthodes pour utiliser la proportionnalité.
+Cours / Explication :
+ Ces pages permettent d’apprendre à déterminer une quatrième proportionnelle, reconnaître graphiquement une situation de proportionnalité, utiliser une échelle et calculer avec des pourcentages.
+Exercices :
+Activité 1 :
+ Type : découverte
+ Consigne : déterminer une quatrième proportionnelle dans une situation de téléchargement
+ Notions utilisées : proportionnalité, tableau, quatrième proportionnelle, coefficient de proportionnalité, produit en croix
+Activité 2 :
+ Type : graphique
+ Consigne : reconnaître une situation de proportionnalité à partir de graphiques
+ Notions utilisées : graphique, droite, origine du repère, tableau de valeurs, grandeurs proportionnelles
+Activité 3 :
+ Type : échelle
+ Consigne : utiliser une carte pour calculer des distances réelles
+ Notions utilisées : échelle, distance réelle, distance sur carte, proportionnalité, conversion
+Activité 4 :
+ Type : pourcentage
+ Consigne : résoudre un problème de recette au chocolat
+ Notions utilisées : pourcentage, proportion, masse, tableau de proportionnalité, calcul de quantité
+Compétences :
+compléter un tableau de proportionnalité
+déterminer une quatrième proportionnelle
+reconnaître un graphique proportionnel
+utiliser une échelle
+calculer un pourcentage

@@ -1,114 +1,30 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+238-239
+Objectif de la page :
+ Calculer des longueurs avec le théorème de Thalès.
+Cours / Explication :
+ Méthode guidée puis entraînement progressif.
+Exercices :
+Je comprends
+ Méthode pas à pas pour appliquer Thalès.
+Je m’échauffe / Questions flash
+ Calculs rapides et repérage de configurations.
+Je m’entraîne 1
+ Exercices d’application directe.
+Je m’entraîne 2
+ Problèmes plus complets.
+Applications concrètes
+arbre
+appartement
+carré
+top chrono
+Compétences :
+identifier une configuration de Thalès
+calculer une longueur
+rédiger un raisonnement

@@ -1,114 +1,35 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+80-81
 Objectif de la page :
-
+ Découvrir la notion de puissance, comprendre l’effet des puissances et apprendre à utiliser les puissances de 10 ainsi que la notation scientifique.
 Cours / Explication :
-
+ Ces pages introduisent le chapitre sur les puissances. Les élèves découvrent comment écrire un produit de facteurs identiques sous forme de puissance, comprendre la croissance rapide liée aux puissances, utiliser les puissances de 10 et découvrir la notation scientifique pour écrire de très grands ou très petits nombres.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Activité 1 :
+ Type : découverte
+ Consigne : observer une situation de partage sur un réseau social pour comprendre la croissance exponentielle
+ Notions utilisées : puissances, multiplication répétée, croissance rapide, produit de facteurs identiques, modélisation mathématique
+Activité 2 :
+ Type : expérimentation
+ Consigne : étudier l’épaisseur d’une feuille pliée plusieurs fois
+ Notions utilisées : puissances de 2, multiplication répétée, évolution exponentielle, ordre de grandeur, estimation
+Activité 3 :
+ Type : calcul
+ Consigne : effectuer des calculs avec les puissances de 10
+ Notions utilisées : puissances de 10, multiplication de puissances, exposant, écriture simplifiée, produit de puissances
+Activité 4 :
+ Type : découverte
+ Consigne : comprendre la notation scientifique à partir des masses de la Terre et d’une molécule d’eau
+ Notions utilisées : notation scientifique, puissances de 10, écriture scientifique, très grands nombres, très petits nombres, ordre de grandeur
+Compétences :
+comprendre la notion de puissance
+reconnaître une multiplication répétée
+utiliser les puissances de 10
+comprendre la notation scientifique
+estimer des ordres de grandeur

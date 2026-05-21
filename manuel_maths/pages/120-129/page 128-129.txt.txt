@@ -1,114 +1,42 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+128-129
 Objectif de la page :
-
+ Apprendre à résoudre des équations simples.
 Cours / Explication :
-
+ Ces pages permettent d’appliquer les premières méthodes de résolution d’équations.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 1 :
+ Type : questions flash
+ Consigne : répondre rapidement sur les équations
+ Notions utilisées : équation, inconnue, solution, égalité, vérification
+Exercice 2 :
+ Type : identification
+ Consigne : déterminer si une valeur est solution d’une équation
+ Notions utilisées : substitution, solution d’équation, égalité numérique, vérification
+Exercice 3 :
+ Type : calcul
+ Consigne : résoudre des équations simples
+ Notions utilisées : résolution d’équation, addition, soustraction, inconnue isolée, équilibre d’égalité
+Exercice 4 :
+ Type : calcul
+ Consigne : résoudre d’autres équations simples
+ Notions utilisées : équation du premier degré, opérations inverses, résolution algébrique, vérification
+Exercice 5 :
+ Type : raisonnement
+ Consigne : analyser une méthode de résolution
+ Notions utilisées : étapes de résolution, logique mathématique, transformations équivalentes
+Exercice 6 :
+ Type : problème
+ Consigne : modéliser une situation par une équation
+ Notions utilisées : mise en équation, inconnue, modélisation, résolution, raisonnement
+Compétences :
+résoudre une équation simple
+tester une solution
+modéliser un problème
+vérifier un résultat

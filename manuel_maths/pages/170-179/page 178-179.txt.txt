@@ -1,114 +1,135 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+178-179
+Objectif de la page :
+ Calculer des probabilités dans des situations simples.
+Cours / Explication :
+ Cette page apprend à déterminer la probabilité d’un événement dans différentes expériences aléatoires simples.
 
-Objectif de la page 
+Exercices :
+Exercice 23
+ Type : Questions flash / probabilités
+ Consigne : dire si les affirmations sur un dé équilibré sont vraies ou fausses
+ Notions utilisées :
+expérience aléatoire
+issues possibles
+probabilité
+nombre pair / impair
+événement contraire
 
-Cours  Explication 
+Exercice 24
+ Type : probabilités
+ Consigne : calculer la probabilité d’obtenir une boule orange dans une urne
+ Notions utilisées :
+probabilité simple
+cas favorables
+cas possibles
+fraction
 
-Exercices 
+Exercice 25
+ Type : probabilités
+ Consigne : calculer la probabilité de perdre connaissant la probabilité de gagner
+ Notions utilisées :
+événement contraire
+somme des probabilités
+calcul mental
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 26
+ Type : probabilités
+ Consigne : calculer la probabilité de gagner un jeu à partir de la probabilité de perdre
+ Notions utilisées :
+événement contraire
+probabilité
+complément à 1
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 27
+ Type : tirage de cartes
+ Consigne : calculer les probabilités de tirer une carte précise ou de ne pas tirer une carte donnée
+ Notions utilisées :
+issues équiprobables
+tirage aléatoire
+probabilité simple
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 28
+ Type : urne / boules numérotées
+ Consigne : analyser les issues possibles selon couleur ou numéro et identifier un événement impossible
+ Notions utilisées :
+issues
+événements
+probabilité
+expérience aléatoire
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 29
+ Type : lancer de pièce
+ Consigne : calculer probabilités avec pile ou face sur un ou plusieurs lancers
+ Notions utilisées :
+pièce équilibrée
+équiprobabilité
+probabilité simple
+répétition d’expérience
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 30
+ Type : cible
+ Consigne : déterminer les probabilités de marquer selon les zones d’une cible carrée
+ Notions utilisées :
+probabilité géométrique
+aire
+proportion
+zones
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 31
+ Type : graphique / bonbons
+ Consigne : déterminer la probabilité de tirer un bonbon rouge à partir d’un diagramme
+ Notions utilisées :
+lecture graphique
+effectifs
+fréquence
+probabilité
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 32
+ Type : urne / boules colorées
+ Consigne : calculer probabilités de tirer certaines couleurs dans une urne
+ Notions utilisées :
+cas favorables
+cas possibles
+fraction
+probabilité simple
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 33
+ Type : cible circulaire
+ Consigne : calculer les probabilités de marquer selon les zones concentriques
+ Notions utilisées :
+aire de disque
+probabilité géométrique
+proportion
+cible
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 34
+ Type : jeu de cartes
+ Consigne : calculer des probabilités à partir d’un petit jeu de cartes
+ Notions utilisées :
+expérience aléatoire
+issues
+événement
+probabilité simple
 
+Exercice 35
+ Type : top chrono
+ Consigne : calculer des probabilités avec un dé à 12 faces
+ Notions utilisées :
+divisibilité
+nombres premiers
+équiprobabilité
+probabilités
 
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Compétences :
+identifier les issues possibles
+calculer une probabilité simple
+utiliser l’événement contraire
+interpréter une situation aléatoire
+appliquer l’équiprobabilité

@@ -1,114 +1,134 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+70-71
 Objectif de la page :
-
+ Réinvestir les notions sur les nombres en écriture fractionnaire à travers des exercices de calcul, de raisonnement et de résolution de problèmes.
 Cours / Explication :
-
+ Ces pages permettent de mobiliser les méthodes vues dans le chapitre : simplification, comparaison, addition, soustraction, multiplication et division de fractions dans des situations variées.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Exercice 71 :
+ Type : calcul
+ Consigne : effectuer des calculs avec des fractions en respectant les méthodes apprises
+ Notions utilisées : addition de fractions, soustraction de fractions, multiplication de fractions, division de fractions, dénominateur commun, simplification, fraction irréductible
+Exercice 72 :
+ Type : calcul
+ Consigne : résoudre des opérations sur fractions
+ Notions utilisées : nombres rationnels, écriture fractionnaire, opérations sur fractions, quotient, simplification
+Exercice 73 :
+ Type : problème
+ Consigne : résoudre une situation concrète utilisant des fractions
+ Notions utilisées : proportion, fractions, raisonnement mathématique, calcul fractionnaire, modélisation
+Exercice 74 :
+ Type : comparaison
+ Consigne : comparer des nombres en écriture fractionnaire
+ Notions utilisées : comparaison de fractions, dénominateur commun, ordre, nombres rationnels, écriture fractionnaire
+Exercice 75 :
+ Type : raisonnement
+ Consigne : justifier une méthode ou un résultat
+ Notions utilisées : raisonnement logique, fractions, justification mathématique, vérification de calcul
+Exercice 76 :
+ Type : calcul
+ Consigne : effectuer des opérations combinées avec fractions
+ Notions utilisées : ordre des opérations, addition, soustraction, multiplication, division, simplification
+Exercice 77 :
+ Type : problème
+ Consigne : résoudre un problème faisant intervenir plusieurs opérations
+ Notions utilisées : fractions, résolution de problème, proportion, calcul fractionnaire, raisonnement
+Exercice 78 :
+ Type : application
+ Consigne : appliquer les méthodes du chapitre dans un exercice complet
+ Notions utilisées : simplification, fractions équivalentes, opérations sur fractions, écriture fractionnaire
+Compétences :
+mobiliser toutes les méthodes du chapitre
+effectuer des calculs sur fractions
+comparer des nombres rationnels
+résoudre des problèmes
+justifier une démarche mathématique
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+70-71
 Objectif de la page :
-
+ Résoudre des problèmes en utilisant les nombres en écriture fractionnaire.
 Cours / Explication :
-
+ Ces pages permettent de réutiliser les différentes méthodes du chapitre dans des problèmes : simplifier des fractions, additionner, soustraire, multiplier, diviser, comparer des proportions et interpréter des résultats.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 107 :
+ Type : problème
+ Consigne : comparer des proportions d’artistes dans un cirque
+ Notions utilisées : fractions, proportion, comparaison de fractions, simplification, raisonnement
+Exercice 108 :
+ Type : calcul / comparaison
+ Consigne : simplifier deux fractions puis les comparer
+ Notions utilisées : simplification de fractions, fractions équivalentes, comparaison, numérateur, dénominateur
+Exercice 109 :
+ Type : propriété
+ Consigne : montrer une égalité avec des produits en croix
+ Notions utilisées : produits en croix, fractions égales, proportionnalité, égalité de quotients
+Exercice 110 :
+ Type : problème
+ Consigne : calculer une proportion de champignons
+ Notions utilisées : addition de fractions, proportion, fractions, dénominateur commun, simplification
+Exercice 111 :
+ Type : problème scientifique
+ Consigne : calculer une résistance totale dans un circuit
+ Notions utilisées : addition de fractions, inverse, division de fractions, écriture fractionnaire, simplification
+Exercice 112 :
+ Type : problème
+ Consigne : calculer des distances parcourues dans un triathlon
+ Notions utilisées : fractions, addition, soustraction, proportion d’une quantité, raisonnement
+Exercice 113 :
+ Type : tableur / diagramme
+ Consigne : utiliser un tableau pour calculer une somme de fractions et représenter un partage
+ Notions utilisées : fractions, addition de fractions, tableur, diagramme circulaire, proportion
+Exercice 114 :
+ Type : langage mathématique
+ Consigne : traduire des phrases par des expressions mathématiques
+ Notions utilisées : fraction d’une quantité, multiplication de fractions, expression littérale, proportion
+Exercice 115 :
+ Type : problème
+ Consigne : calculer des proportions de timbres dans une collection
+ Notions utilisées : fractions, proportion, soustraction de fractions, comparaison, simplification
+Exercice 116 :
+ Type : problème concret
+ Consigne : calculer l’espace restant sur une clé USB
+ Notions utilisées : fractions, proportion d’une capacité, soustraction, multiplication, calcul fractionnaire
+Exercice 117 :
+ Type : problème scientifique
+ Consigne : calculer une résistance électrique avec une formule
+ Notions utilisées : division de fractions, quotient, formule, inverse, simplification
+Exercice 118 :
+ Type : produit croisé
+ Consigne : déterminer une valeur inconnue dans un tableau de proportionnalité
+ Notions utilisées : proportionnalité, produits en croix, fractions égales, équation simple
+Exercice 119 :
+ Type : nombre mystère
+ Consigne : trouver un nombre à partir de son inverse
+ Notions utilisées : inverse, nombre rationnel, fraction, division, raisonnement
+Exercice 120 :
+ Type : problème multi-objectifs
+ Consigne : calculer une dépense et une somme restante
+ Notions utilisées : fractions, addition, soustraction, proportion d’une somme, calcul avec nombres rationnels
+Exercice 121 :
+ Type : programme de calcul
+ Consigne : appliquer un programme de calcul avec des fractions et interpréter le résultat
+ Notions utilisées : programme de calcul, fractions, opérations successives, carré, inverse, raisonnement
+Exercice 122 :
+ Type : problème concret
+ Consigne : calculer une consommation ou une économie liée à une vitesse réduite
+ Notions utilisées : proportionnalité, fractions, pourcentage, vitesse, consommation, raisonnement
+Compétences :
+simplifier et comparer des fractions
+utiliser les produits en croix
+additionner, soustraire, multiplier et diviser des fractions
+résoudre des problèmes avec des proportions
+interpréter un résultat dans une situation concrète

@@ -1,114 +1,72 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+74-75
 Objectif de la page :
-
+ Utiliser les compétences du chapitre dans des exercices variés, des jeux mathématiques et des devoirs.
 Cours / Explication :
-
+ Ces pages proposent des situations d’application : diagrammes, téléchargements, colonies de vacances, grilles magiques, musique, défis, énigmes et devoirs. Les élèves utilisent les fractions pour calculer, comparer, compléter et justifier.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 134 :
+ Type : diagramme circulaire
+ Consigne : interpréter un diagramme sur la consommation d’eau douce
+ Notions utilisées : fractions, proportion, diagramme circulaire, lecture de données, comparaison
+Exercice 135 :
+ Type : problème concret
+ Consigne : calculer la proportion de musique déjà téléchargée
+ Notions utilisées : fractions, quotient, proportion, division, simplification
+Exercice 136 :
+ Type : problème
+ Consigne : calculer des proportions de jeunes inscrits à des activités
+ Notions utilisées : fractions, addition, soustraction, proportion, comparaison de fractions
+Exercice 137 :
+ Type : grilles magiques
+ Consigne : compléter des carrés magiques avec des fractions
+ Notions utilisées : addition de fractions, multiplication de fractions, dénominateur commun, calcul fractionnaire
+Exercice 138 :
+ Type : problème en anglais
+ Consigne : calculer des proportions de nourriture dans un centre équestre
+ Notions utilisées : fractions, proportion d’une quantité, multiplication, division, lecture de problème
+Exercice 139 :
+ Type : musique
+ Consigne : calculer des durées de notes en fractions
+ Notions utilisées : fractions, addition, proportion, unité de temps, équivalences
+Exercice 140 :
+ Type : histoire des maths
+ Consigne : comparer des hauteurs d’eau lors des crues de la Seine
+ Notions utilisées : fractions, comparaison, addition, soustraction, valeurs décimales
+Exercice 141 :
+ Type : jeu mathématique
+ Consigne : placer des dominos pour former un rectangle
+ Notions utilisées : fractions équivalentes, comparaison, simplification, raisonnement logique
+Exercice 142 :
+ Type : défi
+ Consigne : effectuer des calculs puis ranger les lettres associées dans l’ordre croissant
+ Notions utilisées : fractions, opérations sur fractions, ordre croissant, comparaison, simplification
+Exercice 143 :
+ Type : énigme
+ Consigne : trouver la fraction manquante pour équilibrer une balance
+ Notions utilisées : égalité de fractions, addition, soustraction, équation simple, raisonnement
+Exercice 144 :
+ Type : devoir maison
+ Consigne : compléter un diagramme de calcul et écrire l’expression correspondante
+ Notions utilisées : programme de calcul, fractions, opérations successives, expression numérique, fraction irréductible
+Exercice 145 :
+ Type : devoir maison
+ Consigne : calculer des dépenses et des sommes restantes
+ Notions utilisées : fractions d’une somme, addition, soustraction, proportion, calcul avec nombres rationnels
+Exercice 146 :
+ Type : devoir maison / algorithme
+ Consigne : utiliser l’algorithme de Héron d’Alexandrie pour approcher une racine carrée
+ Notions utilisées : fractions, division, moyenne, algorithme, approximation, racine carrée
+Compétences :
+lire et interpréter un diagramme
+calculer des proportions
+compléter des calculs avec fractions
+comparer et classer des fractions
+résoudre des énigmes et problèmes complexes
+utiliser un algorithme de calcul

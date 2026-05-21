@@ -1,114 +1,79 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+138-139
+Objectif de la page :
+ Développer les compétences de représentation, modélisation et résolution de problèmes avec équations.
+Cours / Explication :
+ Ces pages demandent de représenter des situations, de choisir une inconnue, de construire une équation et de résoudre des problèmes issus de contextes variés.
+Exercices :
+Exercice 99 :
+ Type : représentation
+ Consigne : représenter un problème d’âge avec un schéma ou un tableau
+ Notions utilisées : âge, inconnue, tableau, mise en équation, représentation
+Exercice 100 :
+ Type : problème d’âge
+ Consigne : résoudre un problème avec plusieurs personnes et des écarts d’âge
+ Notions utilisées : âge, équation, inconnue, double, somme, résolution
+Exercice 101 :
+ Type : problème d’âge
+ Consigne : résoudre un problème sur des âges actuels et futurs
+ Notions utilisées : mise en équation, âge, années écoulées, inconnue, vérification
+Exercice 102 :
+ Type : problème d’âge
+ Consigne : trouver les âges de plusieurs personnes à partir d’informations données
+ Notions utilisées : équation, âge, comparaison, somme, raisonnement
+Exercice 103 :
+ Type : problème de club sportif
+ Consigne : trouver le nombre de filles et de garçons dans un club
+ Notions utilisées : mise en équation, effectif total, proportion, inconnue, résolution
+Exercice 104 :
+ Type : problème de billes
+ Consigne : déterminer le nombre de billes de chaque couleur
+ Notions utilisées : équation, partage, quantité totale, inconnue, modélisation
+Exercice 105 :
+ Type : problème concret
+ Consigne : résoudre un problème d’achat avec des prix différents
+ Notions utilisées : prix, quantité, équation, somme totale, inconnue
+Exercice 106 :
+ Type : sciences physiques
+ Consigne : utiliser la loi d’Ohm pour résoudre un problème
+ Notions utilisées : formule, équation, tension, intensité, résistance, substitution
+Exercice 107 :
+ Type : problème familial
+ Consigne : déterminer le nombre de filles et de garçons dans une famille
+ Notions utilisées : équation, effectifs, inconnue, comparaison, modélisation
+Exercice 108 :
+ Type : géométrie
+ Consigne : tracer un carré et un cercle ayant une même propriété
+ Notions utilisées : aire, périmètre, équation, carré, cercle, rayon
+Exercice 109 :
+ Type : conversion / sciences
+ Consigne : utiliser une formule pour convertir des températures
+ Notions utilisées : formule, équation, degrés Celsius, degrés Fahrenheit, substitution
+Exercice 110 :
+ Type : problème concret
+ Consigne : résoudre un problème sur une carte cadeau
+ Notions utilisées : prix, monnaie, équation, somme restante, inconnue
+Exercice 111 :
+ Type : sport / vitesse
+ Consigne : calculer une vitesse ou une distance à partir d’un temps
+ Notions utilisées : vitesse, distance, temps, proportionnalité, équation
+Exercice 112 :
+ Type : problème d’âge
+ Consigne : résoudre une situation entre deux amis
+ Notions utilisées : âge, équation, inconnue, comparaison, résolution
+Exercice 113 :
+ Type : problème concret
+ Consigne : résoudre un problème de masse ou de prix
+ Notions utilisées : masse, prix, équation, proportionnalité, calcul
+Compétences :
+représenter une situation
+choisir une inconnue
+modéliser un problème
+résoudre une équation
+appliquer les équations à des situations concrètes

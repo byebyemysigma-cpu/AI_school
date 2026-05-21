@@ -1,114 +1,34 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+124-125
 Objectif de la page :
-
+ Découvrir les équations et leur résolution.
 Cours / Explication :
-
+ Ces pages introduisent les équations à travers des situations concrètes et montrent comment identifier une inconnue et construire une égalité.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Activité 1 :
+ Type : découverte
+ Consigne : résoudre une situation avec une valeur inconnue
+ Notions utilisées : équation, inconnue, égalité, modélisation, raisonnement mathématique
+Activité 2 :
+ Type : découverte
+ Consigne : traduire une situation en équation
+ Notions utilisées : mise en équation, inconnue, expression littérale, égalité, modélisation
+Activité 3 :
+ Type : raisonnement
+ Consigne : tester différentes valeurs pour trouver la solution
+ Notions utilisées : solution d’une équation, test de valeurs, vérification, égalité
+Activité 4 :
+ Type : démonstration
+ Consigne : comprendre une méthode de résolution
+ Notions utilisées : résolution d’équation, équilibre d’une égalité, raisonnement algébrique
+Compétences :
+comprendre une équation
+identifier une inconnue
+traduire une situation
+vérifier une solution

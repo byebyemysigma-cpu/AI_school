@@ -1,114 +1,52 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+220-221
+Objectif de la page :
+ S’entraîner à démontrer qu’un triangle est rectangle ou qu’il ne l’est pas.
+Cours / Explication :
+ Cette double page apprend à utiliser la réciproque du théorème de Pythagore pour vérifier la nature d’un triangle.
+Exercices :
+Je comprends
+ Type : méthode guidée
+ Consigne : comparer le carré du plus grand côté avec la somme des carrés des deux autres côtés pour déterminer si un triangle est rectangle.
+Questions Flash
+ Type : entraînement rapide
+ Consigne : observer figures et longueurs pour répondre vite.
+Exercice 31
+ Déterminer si des triangles colorés sont rectangles.
+Exercice 32
+ Repérer et corriger des erreurs de raisonnement.
+Exercice 33
+ Analyser une démonstration incomplète.
+Exercice 34
+ Justifier si plusieurs triangles sont rectangles.
+Exercice 35
+ Montrer que certains triangles ne sont pas rectangles.
+Exercice 36
+ Tester plusieurs triangles à partir d’un tableau.
+Exercice 37
+ Utiliser les longueurs d’une figure complexe.
+Exercice 38
+ Vérifier si une hauteur forme un angle droit.
+Exercice 39 (Pix)
+ Utiliser un tableur pour automatiser les calculs.
+Exercice 40 : Les maths autour de moi
+ Application avec une étagère.
+Exercice 41 : Les maths autour de moi
+ Application avec un terrain.
+Exercice 42
+ Tester un parallélogramme.
+Exercice 43
+ Déterminer la nature d’un quadrilatère.
+Exercice 44 : Top chrono
+ Défi rapide.
+Compétences :
+utiliser la réciproque de Pythagore
+justifier
+comparer des longueurs
+raisonner

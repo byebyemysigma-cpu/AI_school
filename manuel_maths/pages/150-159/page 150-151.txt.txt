@@ -1,228 +1,82 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+150-151
+Objectif de la page :
+ Déterminer une quatrième proportionnelle.
+Cours / Explication :
+ Ces pages expliquent comment compléter un tableau de proportionnalité en utilisant l’égalité des produits en croix ou le coefficient de proportionnalité.
+Exercices :
+Exercice 1 :
+ Type : questions flash
+ Consigne : résoudre rapidement des situations de proportionnalité simples
+ Notions utilisées : proportionnalité, calcul mental, rapport, multiplication, division
+Exercice 2 :
+ Type : vérification
+ Consigne : dire si les tableaux sont des tableaux de proportionnalité en calculant les produits en croix
+ Notions utilisées : tableau de proportionnalité, produits en croix, égalité de rapports
+Exercice 3 :
+ Type : vérification
+ Consigne : vérifier des tableaux de proportionnalité avec les produits en croix
+ Notions utilisées : proportionnalité, produits en croix, égalité, tableau
+Exercice 4 :
+ Type : calcul
+ Consigne : calculer une valeur inconnue dans des égalités de fractions
+ Notions utilisées : quatrième proportionnelle, égalité de fractions, produit en croix, valeur inconnue
+Exercice 5 :
+ Type : tableau
+ Consigne : compléter des tableaux de proportionnalité
+ Notions utilisées : tableau de proportionnalité, quatrième proportionnelle, produit en croix, coefficient de proportionnalité
+Exercice 6 :
+ Type : tableau
+ Consigne : compléter des tableaux de proportionnalité avec la méthode adaptée
+ Notions utilisées : proportionnalité, coefficient multiplicateur, produit en croix, grandeurs proportionnelles
+Exercice 7 :
+ Type : calculatrice
+ Consigne : compléter des tableaux de proportionnalité en utilisant la calculatrice
+ Notions utilisées : proportionnalité, calculatrice, valeur inconnue, produit en croix
+Exercice 8 :
+ Type : problème concret
+ Consigne : compléter un tableau lié à une photocopieuse et au nombre de pages imprimées
+ Notions utilisées : proportionnalité, temps, nombre de pages, tableau, quatrième proportionnelle
+Exercice 9 :
+ Type : recette
+ Consigne : adapter une recette de gâteau selon le nombre de personnes
+ Notions utilisées : proportionnalité, recette, quantités, nombre de personnes, produit en croix
+Exercice 10 :
+ Type : problème de vitesse
+ Consigne : calculer une distance ou un temps dans une situation de trajet
+ Notions utilisées : vitesse, distance, temps, proportionnalité, conversion
+Exercice 11 :
+ Type : tableau
+ Consigne : compléter un tableau reliant distance parcourue et prix du péage
+ Notions utilisées : proportionnalité, distance, prix, tableau, coefficient de proportionnalité
+Exercice 12 :
+ Type : téléchargement
+ Consigne : compléter un tableau de temps et de taille de fichier
+ Notions utilisées : proportionnalité, temps, taille de fichier, débit, tableau
+Exercice 13 :
+ Type : problème concret
+ Consigne : compléter un tableau de prix et de longueur de tissu
+ Notions utilisées : proportionnalité, prix, longueur, produit en croix, valeur inconnue
+Exercice 14 :
+ Type : recette
+ Consigne : calculer la quantité d’ingrédients nécessaire pour préparer un cocktail
+ Notions utilisées : proportionnalité, recette, volume, litre, quantité
+Exercice 15 :
+ Type : problème de vitesse
+ Consigne : calculer une durée ou une distance pour un marathon
+ Notions utilisées : vitesse moyenne, distance, temps, proportionnalité, conversion d’unités
+Exercice 16 :
+ Type : top chrono
+ Consigne : résoudre rapidement un problème de fuite d’eau
+ Notions utilisées : proportionnalité, débit, volume d’eau, temps, conversion
+Compétences :
+reconnaître un tableau de proportionnalité
+compléter une quatrième proportionnelle
+utiliser les produits en croix
+résoudre des problèmes concrets de proportionnalité

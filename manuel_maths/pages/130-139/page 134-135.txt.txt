@@ -1,114 +1,131 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+134-135
+Objectif de la page :
+ Réviser la mise en équation, la résolution d’équations du premier degré et la résolution de problèmes.
+Cours / Explication :
+ Ces pages permettent de vérifier les acquis du chapitre : reconnaître une solution, mettre un problème en équation, résoudre une équation et interpréter le résultat.
+Exercices :
+Exercice 57 :
+ Type : cours
+ Consigne : reconnaître si une valeur est solution d’une équation
+ Notions utilisées : équation, solution, inconnue, vérification par substitution, égalité vraie ou fausse
+Exercice 58 :
+ Type : cours
+ Consigne : déterminer une solution à partir d’une équation simple
+ Notions utilisées : équation du premier degré, inconnue, résolution, opérations inverses
+Exercice 59 :
+ Type : cours
+ Consigne : traduire un problème de nombres consécutifs en équation
+ Notions utilisées : mise en équation, nombres consécutifs, inconnue, somme, résolution
+Exercice 60 :
+ Type : cours
+ Consigne : résoudre un problème d’âge à partir d’une équation
+ Notions utilisées : âge, inconnue, équation, quadruple, vérification
+Exercice 61 :
+ Type : cours
+ Consigne : résoudre un problème avec deux âges
+ Notions utilisées : mise en équation, âge, somme, inconnue, résolution
+Exercice 62 :
+ Type : problème
+ Consigne : écrire une équation à partir d’une situation de bracelets
+ Notions utilisées : mise en équation, inconnue, multiplication, addition, résolution de problème
+Exercice 63 :
+ Type : géométrie
+ Consigne : traduire une figure en expression puis choisir l’expression correcte
+ Notions utilisées : expression littérale, longueur, périmètre, figure géométrique, modélisation
+Exercice 64 :
+ Type : problème
+ Consigne : résoudre un problème avec un programme de calcul
+ Notions utilisées : équation, programme de calcul, inconnue, opérations successives, résolution
+Exercice 65 :
+ Type : calcul
+ Consigne : calculer une expression pour plusieurs valeurs
+ Notions utilisées : substitution, expression littérale, calcul numérique, inconnue
+Exercice 66 :
+ Type : calcul
+ Consigne : déterminer quelle valeur est solution d’une équation
+ Notions utilisées : équation, solution, substitution, vérification
+Exercice 67 :
+ Type : calcul
+ Consigne : résoudre des équations simples
+ Notions utilisées : équation du premier degré, opérations inverses, inconnue, égalité
+Exercice 68 :
+ Type : résolution
+ Consigne : résoudre plusieurs équations
+ Notions utilisées : résolution d’équation, addition, soustraction, multiplication, division, vérification
+Exercice 69 :
+ Type : résolution
+ Consigne : résoudre des équations variées
+ Notions utilisées : équation, inconnue, réduction, opérations inverses
+Exercice 70 :
+ Type : résolution
+ Consigne : résoudre des équations plus complexes
+ Notions utilisées : équation du premier degré, calcul littéral, transformations équivalentes, solution
+Exercice 71 :
+ Type : résolution
+ Consigne : résoudre des équations avec inconnue dans les deux membres
+ Notions utilisées : inconnue, membres d’une équation, réduction, isolement de l’inconnue
+Exercice 72 :
+ Type : résolution
+ Consigne : résoudre des équations avec parenthèses
+ Notions utilisées : distributivité, développement, réduction, équation
+Exercice 73 :
+ Type : résolution
+ Consigne : résoudre des équations et vérifier les solutions
+ Notions utilisées : équation, solution, vérification, calcul algébrique
+Exercice 74 :
+ Type : problème numérique
+ Consigne : trouver un nombre à partir d’une relation donnée
+ Notions utilisées : mise en équation, inconnue, opérations inverses, résolution
+Exercice 75 :
+ Type : problème numérique
+ Consigne : trouver deux nombres entiers consécutifs
+ Notions utilisées : nombres consécutifs, somme, inconnue, équation
+Exercice 76 :
+ Type : problème numérique
+ Consigne : résoudre un problème avec trois nombres entiers consécutifs
+ Notions utilisées : nombres consécutifs, somme, équation, raisonnement
+Exercice 77 :
+ Type : problème numérique
+ Consigne : trouver un nombre entier à partir d’une condition
+ Notions utilisées : équation, quart, somme, inconnue, résolution
+Exercice 78 :
+ Type : problème d’âge
+ Consigne : résoudre une situation avec plusieurs âges
+ Notions utilisées : âge, équation, inconnue, somme, résolution de problème
+Exercice 79 :
+ Type : problème concret
+ Consigne : résoudre un problème d’achat ou de quantité
+ Notions utilisées : mise en équation, prix, quantité, inconnue, calcul
+Exercice 80 :
+ Type : problème concret
+ Consigne : résoudre un problème de cartes Pokémon
+ Notions utilisées : équation, collection, ajout, total, inconnue
+Exercice 81 :
+ Type : géométrie
+ Consigne : exprimer et comparer des périmètres de rectangles
+ Notions utilisées : périmètre, rectangle, longueur, largeur, expression littérale, équation
+Exercice 82 :
+ Type : pourcentage / problème concret
+ Consigne : calculer un prix avant soldes
+ Notions utilisées : pourcentage, réduction, équation, prix initial, proportionnalité
+Exercice 83 :
+ Type : géométrie
+ Consigne : déterminer une valeur pour un périmètre donné
+ Notions utilisées : périmètre, polygone, inconnue, équation, longueurs
+Exercice 84 :
+ Type : problème d’âge
+ Consigne : résoudre un problème sur l’âge d’un enfant et de son père
+ Notions utilisées : âge, moitié, double, équation, mise en équation
+Compétences :
+tester une solution
+résoudre une équation
+mettre un problème en équation
+utiliser les équations en géométrie
+interpréter une solution

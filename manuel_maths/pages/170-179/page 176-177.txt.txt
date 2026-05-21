@@ -1,0 +1,110 @@
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+176-177
+Objectif de la page :
+ Étudier des données statistiques sous forme de tableaux et de graphiques.
+Cours / Explication :
+ Ces pages permettent de lire, interpréter et construire différentes représentations statistiques à partir de données concrètes.
+
+Exercices :
+Exercice 14
+ Type : statistiques
+ Consigne : calculer la fréquence d’apparition d’un résultat lors de lancers de dé
+ Notions utilisées :
+fréquence
+effectif
+expérience aléatoire
+statistiques
+calcul de proportion
+
+Exercice 15
+ Type : lecture graphique
+ Consigne : interpréter un graphique représentant la fréquentation d’une station de ski
+ Notions utilisées :
+lecture graphique
+diagramme
+statistiques
+comparaison de données
+interprétation
+
+Exercice 16
+ Type : tableau statistique
+ Consigne : compléter et analyser un tableau démographique
+ Notions utilisées :
+tableau statistique
+effectif
+organisation de données
+lecture de tableau
+comparaison
+
+Exercice 17
+ Type : diagramme circulaire
+ Consigne : analyser la répartition des membres d’un club selon leur âge
+ Notions utilisées :
+diagramme circulaire
+pourcentage
+angle
+répartition
+lecture graphique
+
+Exercice 18
+ Type : écologie / statistiques
+ Consigne : analyser des données sur le gaspillage alimentaire
+ Notions utilisées :
+moyenne
+série statistique
+tableau
+interprétation de données
+comparaison
+
+Exercice 19
+ Type : représentation graphique
+ Consigne : compléter un tableau puis construire un diagramme circulaire à partir de ventes
+ Notions utilisées :
+effectif
+fréquence
+diagramme circulaire
+angle
+représentation statistique
+
+Exercice 20
+ Type : statistiques / réseaux sociaux
+ Consigne : analyser le temps passé sur les réseaux sociaux à partir de données statistiques
+ Notions utilisées :
+moyenne
+médiane
+série statistique
+comparaison
+interprétation
+
+Exercice 21
+ Type : construction graphique
+ Consigne : construire un diagramme circulaire représentant les adhérents d’un club sportif
+ Notions utilisées :
+diagramme circulaire
+angle
+proportion
+représentation graphique
+statistiques
+
+Exercice 22
+ Type : top chrono
+ Consigne : analyser les ventes de pizzas à partir d’un diagramme statistique
+ Notions utilisées :
+moyenne
+médiane
+diagramme
+lecture graphique
+interprétation statistique
+
+Compétences :
+lire un tableau statistique
+calculer une fréquence
+interpréter un graphique
+construire une représentation statistique
+comparer des données

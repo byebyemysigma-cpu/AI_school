@@ -1,114 +1,56 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+218-219
+Objectif de la page :
+ Calculer des longueurs dans des triangles rectangles.
+Cours / Explication :
+ Cette double page applique le théorème à des problèmes de calcul plus concrets.
+Exercices :
+Je comprends
+ Type : méthode guidée
+ Consigne : calculer une longueur inconnue dans un triangle rectangle.
+Questions Flash
+ Type : calcul rapide
+ Consigne : carrés, comparaisons et calculs mentaux.
+Exercice 15
+ Corriger des erreurs de raisonnement.
+Exercice 16
+ Comparer des affirmations.
+Exercice 17
+ Utiliser la calculatrice pour des valeurs approchées.
+Exercice 18
+ Calculer des longueurs manquantes.
+Exercice 19
+ Déterminer des longueurs dans des triangles.
+Exercice 20
+ Valeurs approchées avec calculatrice.
+Exercice 21
+ Lire un résultat de calculatrice.
+Exercice 22
+ Compléter un tableau de longueurs.
+Exercice 23
+ Calculer la diagonale d’un rectangle.
+Exercice 24
+ Calcul sur quadrillage.
+Exercice 25
+ Encadrer des racines carrées.
+Exercice 26 : Les maths autour de moi
+ Application concrète avec un parc.
+Exercice 27
+ Losange et diagonales.
+Exercice 28
+ Calculs exacts.
+Exercice 29
+ Encadrement de racines carrées sans calculatrice.
+Exercice 30 : Top chrono
+ Défi rapide de calcul.
+Compétences :
+calculer une longueur
+utiliser Pythagore
+donner des valeurs exactes ou approchées
+résoudre des problèmes concrets

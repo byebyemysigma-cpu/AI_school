@@ -1,114 +1,63 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+92-93
 Objectif de la page :
-
+ Résoudre des problèmes utilisant les puissances.
 Cours / Explication :
-
+ Ces pages mobilisent les puissances dans des situations concrètes : croissance, population, informatique, science et modélisation.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 87 :
+ Type : problème concret
+ Consigne : modéliser la croissance d’un nénuphar
+ Notions utilisées : croissance exponentielle, doublement, puissances de 2, modélisation mathématique, raisonnement
+Exercice 88 :
+ Type : problème historique
+ Consigne : résoudre le problème du riz et de l’échiquier
+ Notions utilisées : puissances, somme de puissances, croissance exponentielle, grands nombres
+Exercice 89 :
+ Type : problème numérique
+ Consigne : calculer un nombre d’appuis possibles
+ Notions utilisées : puissances de 10, combinatoire, dénombrement, ordre de grandeur
+Exercice 90 :
+ Type : problème scientifique
+ Consigne : étudier des globules rouges
+ Notions utilisées : notation scientifique, très grands nombres, biologie, estimation
+Exercice 91 :
+ Type : problème numérique
+ Consigne : travailler autour du nombre Google
+ Notions utilisées : puissances de 10, très grands nombres, somme de chiffres, raisonnement
+Exercice 92 :
+ Type : problème scientifique
+ Consigne : utiliser la notation scientifique dans un contexte réel
+ Notions utilisées : notation scientifique, ordre de grandeur, estimation, comparaison
+Exercice 93 :
+ Type : problème concret
+ Consigne : estimer un nombre d’actions répétitives humaines
+ Notions utilisées : estimation, puissances, ordre de grandeur, modélisation
+Exercice 94 :
+ Type : vitesse / astronomie
+ Consigne : calculer des distances astronomiques
+ Notions utilisées : vitesse, temps, notation scientifique, distance, conversion
+Exercice 95 :
+ Type : problème physique
+ Consigne : calculer un volume ou une capacité
+ Notions utilisées : puissances, volume, unités, modélisation
+Exercice 96 :
+ Type : multi-objectifs
+ Consigne : résoudre un grand problème de dénombrement stratégique
+ Notions utilisées : combinatoire, puissances, très grands nombres, raisonnement logique
+Exercice 97 :
+ Type : calcul mental
+ Consigne : effectuer une somme utilisant des puissances
+ Notions utilisées : calcul numérique, puissances, simplification
+Compétences :
+modéliser une croissance exponentielle
+utiliser de très grands nombres
+appliquer la notation scientifique
+résoudre des problèmes scientifiques
+estimer des ordres de grandeur

@@ -1,114 +1,75 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+198-199
+Objectif de la page :
+ Reconnaître et utiliser les propriétés des triangles égaux.
+Cours / Explication :
+ Cette double page propose des exercices d’application sur l’égalité de triangles et les démonstrations géométriques.
+Exercices :
+Exercice 12 : Questions flash
+ Type : vrai / faux
+ Consigne : répondre à des affirmations sur les triangles égaux.
+ Notions utilisées : triangles égaux, propriétés, raisonnement
+Exercice 13 : Construction
+ Type : géométrie
+ Consigne : construire un triangle égal à un triangle donné.
+ Notions utilisées : triangles égaux, construction géométrique, mesures
+Exercice 14 : Justification
+ Type : argumentation
+ Consigne : expliquer une propriété concernant des triangles égaux.
+ Notions utilisées : raisonnement, justification, géométrie
+Exercice 15 : Identifier des angles égaux
+ Type : lecture de figure
+ Consigne : repérer et justifier les égalités d’angles entre triangles.
+ Notions utilisées : angles, triangles égaux, comparaison
+Exercice 16 : Propriété illustrée
+ Type : observation
+ Consigne : identifier la propriété géométrique représentée sur des figures.
+ Notions utilisées : triangles égaux, propriétés, comparaison
+Exercice 17 : Analyse de triangles
+ Type : comparaison
+ Consigne : déterminer si deux triangles sont égaux et justifier.
+ Notions utilisées : longueurs, angles, triangles égaux
+Exercice 18 : Je m’entraîne
+ Type : raisonnement
+ Consigne : utiliser les propriétés des triangles égaux dans une situation géométrique.
+ Notions utilisées : triangles égaux, démonstration, justification
+Exercice 19 : Figures à comparer
+ Type : analyse
+ Consigne : observer plusieurs figures et déterminer les triangles égaux.
+ Notions utilisées : comparaison de figures, longueurs, angles
+Exercice 20 : Construction
+ Type : géométrie
+ Consigne : reproduire une figure et construire un triangle égal à un autre.
+ Notions utilisées : construction, triangles égaux, mesures
+Exercice 21 : Situation concrète
+ Type : modélisation
+ Consigne : appliquer les triangles égaux à une situation réelle.
+ Notions utilisées : géométrie appliquée, triangles égaux
+Exercice 22 : Démonstration
+ Type : raisonnement
+ Consigne : expliquer pourquoi certains triangles sont égaux.
+ Notions utilisées : démonstration, géométrie, propriétés
+Exercice 23 : Calcul géométrique
+ Type : calcul
+ Consigne : utiliser l’égalité de triangles pour déterminer une mesure.
+ Notions utilisées : angles, longueurs, triangles égaux
+Exercice 24 : Déduction géométrique
+ Type : raisonnement
+ Consigne : utiliser plusieurs propriétés pour déduire une conclusion géométrique.
+ Notions utilisées : triangles égaux, parallélisme, démonstration
+Exercice 25 : Top chrono
+ Type : problème rapide
+ Consigne : expliquer pourquoi deux triangles sont égaux dans différentes situations.
+ Notions utilisées : triangles égaux, justification rapide
+Compétences :
+reconnaître des triangles égaux
+justifier une égalité
+construire des figures
+utiliser des propriétés géométriques
+raisonner avec précision

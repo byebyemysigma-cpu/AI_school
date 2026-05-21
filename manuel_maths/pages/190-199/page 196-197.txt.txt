@@ -1,114 +1,63 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+196-197
+Objectif de la page :
+ S’entraîner à transformer une figure par translation.
+Cours / Explication :
+ Cette double page propose des exercices progressifs pour appliquer concrètement les propriétés de translation.
+Exercices :
+Exercice 1 : Je comprends
+ Type : exercice guidé
+ Consigne : construire l’image d’un trapèze par translation, identifier la nature de la nouvelle figure et déterminer son aire.
+ Notions utilisées : translation, construction géométrique, trapèze, aire, parallélisme
+Exercice 2 : Questions flash
+ Type : vrai / faux
+ Consigne : répondre à des affirmations sur les propriétés des translations.
+ Notions utilisées : translation, conservation des longueurs, parallélisme, géométrie
+Exercice 3 : Description de schéma
+ Type : observation géométrique
+ Consigne : décrire une transformation observée sur une illustration.
+ Notions utilisées : translation, vocabulaire géométrique, observation
+Exercice 4 : Construction sur quadrillage
+ Type : géométrie
+ Consigne : reproduire des figures et construire leurs images par translation.
+ Notions utilisées : translation, quadrillage, repérage, construction
+Exercice 5 : Identifier une translation
+ Type : analyse de figures
+ Consigne : déterminer quelle translation permet de passer d’une figure à une autre.
+ Notions utilisées : translation, direction, sens, longueur
+Exercice 6 : Trouver une translation
+ Type : repérage
+ Consigne : associer différentes figures déplacées à la translation correspondante.
+ Notions utilisées : translation, observation, comparaison
+Exercice 7 : L’écologie autour de moi
+ Type : modélisation
+ Consigne : analyser un motif végétal et identifier les translations permettant sa construction.
+ Notions utilisées : translation, symétrie visuelle, reproduction de motifs
+Exercice 8 : Construction sur quadrillage
+ Type : construction géométrique
+ Consigne : reproduire des figures et construire leurs images par translation.
+ Notions utilisées : translation, quadrillage, repérage, géométrie
+Exercice 9 : Pavage hexagonal
+ Type : translation sur pavage
+ Consigne : déterminer les translations reliant différentes cellules d’un pavage.
+ Notions utilisées : translation, repérage spatial, pavage
+Exercice 10 : Motifs géométriques
+ Type : analyse de figures
+ Consigne : déterminer la nature d’un quadrilatère obtenu par translations.
+ Notions utilisées : translation, quadrilatère, parallélisme, géométrie
+Exercice 11 : Top chrono
+ Type : problème rapide
+ Consigne : résoudre un problème de translation sur une figure géométrique.
+ Notions utilisées : translation, longueurs, parallélisme, aire
+Compétences :
+construire une translation
+reconnaître une translation
+utiliser les propriétés conservées
+raisonner sur figures
+travailler sur quadrillage

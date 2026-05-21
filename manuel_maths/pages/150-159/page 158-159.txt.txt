@@ -1,114 +1,99 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+158-159
+Objectif de la page :
+ Réviser les objectifs du chapitre sur la proportionnalité.
+Cours / Explication :
+ Ces pages permettent de vérifier les acquis : tableaux de proportionnalité, quatrième proportionnelle, graphiques, grandeurs proportionnelles et pourcentages.
+Exercices :
+Exercice 58 :
+ Type : cours
+ Consigne : compléter une situation de proportionnalité avec des paquets de gâteaux
+ Notions utilisées : proportionnalité, tableau, coefficient de proportionnalité, quatrième proportionnelle
+Exercice 59 :
+ Type : cours
+ Consigne : calculer une quantité de sucre pour un nombre de personnes
+ Notions utilisées : proportionnalité, recette, masse, tableau de proportionnalité
+Exercice 60 :
+ Type : cours
+ Consigne : répartir des billes selon un ratio donné
+ Notions utilisées : ratio, partage proportionnel, proportionnalité, calcul de quantité
+Exercice 61 :
+ Type : cours
+ Consigne : calculer une vitesse à partir d’une distance et d’un temps
+ Notions utilisées : vitesse, distance, temps, proportionnalité
+Exercice 62 :
+ Type : cours
+ Consigne : calculer un nouveau prix après une baisse de 10 %
+ Notions utilisées : pourcentage, réduction, prix initial, prix final
+Exercice 63 :
+ Type : tableau
+ Consigne : compléter un tableau de proportionnalité avec des nombres inconnus
+ Notions utilisées : produit en croix, quatrième proportionnelle, tableau de proportionnalité, inconnues
+Exercice 64 :
+ Type : téléchargement
+ Consigne : compléter un tableau reliant taille de fichier et temps de téléchargement
+ Notions utilisées : proportionnalité, débit, temps, taille de fichier, tableau
+Exercice 65 :
+ Type : calcul
+ Consigne : calculer des valeurs inconnues dans des égalités de rapports
+ Notions utilisées : égalité de fractions, produit en croix, quatrième proportionnelle
+Exercice 66 :
+ Type : graphique
+ Consigne : représenter des tarifs et dire s’ils sont proportionnels au nombre de parties
+ Notions utilisées : graphique, proportionnalité, tableau, droite passant par l’origine
+Exercice 67 :
+ Type : masse
+ Consigne : calculer une masse ou une quantité avec des briques identiques
+ Notions utilisées : proportionnalité, masse, multiplication, quatrième proportionnelle
+Exercice 68 :
+ Type : vitesse
+ Consigne : calculer une durée ou une distance avec une vitesse constante
+ Notions utilisées : vitesse, distance, temps, proportionnalité
+Exercice 69 :
+ Type : géométrie
+ Consigne : compléter un tableau de diamètres, longueurs de cercle et aires
+ Notions utilisées : cercle, diamètre, longueur, aire, proportionnalité
+Exercice 70 :
+ Type : navigation
+ Consigne : utiliser une carte de course pour calculer des distances ou écarts
+ Notions utilisées : distance, carte, proportionnalité, lecture de données
+Exercice 71 :
+ Type : pourcentage
+ Consigne : calculer des pourcentages simples
+ Notions utilisées : pourcentage, valeur partielle, valeur totale, calcul mental
+Exercice 72 :
+ Type : comparaison de prix
+ Consigne : comparer les dépenses de plusieurs personnes selon des réductions
+ Notions utilisées : pourcentage, réduction, prix initial, prix final, comparaison
+Exercice 73 :
+ Type : statistiques sportives
+ Consigne : comparer des taux de réussite à partir de tirs réussis
+ Notions utilisées : pourcentage, taux de réussite, comparaison, effectif
+Exercice 74 :
+ Type : évolution de prix
+ Consigne : calculer plusieurs augmentations successives d’un prix
+ Notions utilisées : pourcentage d’augmentation, prix initial, prix final, évolutions successives
+Exercice 75 :
+ Type : statistiques
+ Consigne : calculer des effectifs à partir de pourcentages dans un concert
+ Notions utilisées : pourcentage, effectif total, proportion, calcul de nombre
+Exercice 76 :
+ Type : statistiques
+ Consigne : comparer des populations dans plusieurs départements
+ Notions utilisées : pourcentage, évolution, population, tableau statistique, comparaison
+Compétences :
+compléter un tableau de proportionnalité
+utiliser les produits en croix
+reconnaître une situation proportionnelle graphiquement
+calculer avec des vitesses et des grandeurs
+manipuler les pourcentages
 
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
 
 
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
 
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 

@@ -1,114 +1,26 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+210-211
+Objectif de la page :
+ Découvrir le nouveau chapitre sur le théorème de Pythagore et voir une application concrète.
+Cours / Explication :
+ Cette double page introduit le théorème de Pythagore à travers une situation réelle : utiliser une échelle en sécurité. On découvre aussi les objectifs du chapitre.
+Exercices :
+Tâche complexe 1 : Le tour du Vendée Globe
+ Type : problème complexe
+ Consigne : suivre les déplacements des skippers sur une carte et utiliser les indications pour déterminer une zone géographique.
+ Notions utilisées : déplacements, repérage, raisonnement géométrique
+Tâche complexe 2 : Les problèmes DUDU
+ Type : logique / raisonnement
+ Consigne : résoudre un problème de logique proposé par les frères DUDU.
+ Notions utilisées : raisonnement, logique
+Compétences :
+découvrir le chapitre
+résoudre un problème complexe
+raisonner
+interpréter une situation concrète

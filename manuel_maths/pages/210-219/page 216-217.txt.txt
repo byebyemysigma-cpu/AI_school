@@ -1,114 +1,51 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+216-217
+Objectif de la page :
+ S’entraîner à écrire et utiliser l’égalité de Pythagore.
+Cours / Explication :
+ Cette double page permet d’appliquer directement le théorème dans de nombreux exercices progressifs.
+Exercices :
+Je comprends
+ Type : méthode
+ Consigne : écrire l’égalité de Pythagore dans un triangle rectangle.
+Questions Flash
+ Type : calcul mental
+ Consigne : calculer rapidement carrés, longueurs et égalités.
+Exercice 1
+ Identifier hypoténuse et côtés de l’angle droit.
+Exercice 2
+ Même travail d’identification dans d’autres triangles.
+Exercice 3
+ Calculs à partir d’une figure donnée.
+Exercice 4
+ Utiliser les longueurs pour écrire l’égalité correcte.
+Exercice 5
+ Écrire l’égalité de Pythagore dans différents triangles.
+Exercice 6
+ Associer informations géométriques.
+Exercice 7
+ Construire des triangles à partir de longueurs données.
+Exercice 8
+ Repérer les triangles rectangles.
+Exercice 9
+ Compléter des égalités.
+Exercice 10
+ Analyser des affirmations.
+Exercice 11 : Les maths autour de moi
+ Observer des objets du quotidien et appliquer Pythagore.
+Exercice 12
+ Rédiger des justifications.
+Exercice 13 : Top chrono
+ Défi rapide de vérification d’égalités.
+Compétences :
+appliquer le théorème
+identifier les éléments d’un triangle rectangle
+calculer
+justifier
+ 

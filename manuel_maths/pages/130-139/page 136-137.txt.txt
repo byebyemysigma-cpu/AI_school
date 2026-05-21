@@ -1,114 +1,75 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+136-137
+Objectif de la page :
+ Résoudre des problèmes plus complexes à l’aide d’équations.
+Cours / Explication :
+ Ces pages permettent d’utiliser les équations dans des situations variées : nombres, géométrie, partage, déplacements et problèmes concrets.
+Exercices :
+Exercice 85 :
+ Type : problème
+ Consigne : résoudre un problème d’animaux avec des pattes et des têtes
+ Notions utilisées : mise en équation, inconnue, système de comptage, animaux, vérification
+Exercice 86 :
+ Type : problème concret
+ Consigne : déterminer une quantité dans une cantine ou un groupe
+ Notions utilisées : équation, effectifs, proportion, inconnue, résolution
+Exercice 87 :
+ Type : problème géométrique
+ Consigne : calculer une aire ou une longueur à partir d’une figure
+ Notions utilisées : géométrie, aire, expression littérale, équation, inconnue
+Exercice 88 :
+ Type : calcul
+ Consigne : développer ou réduire une expression puis calculer une valeur
+ Notions utilisées : calcul littéral, développement, réduction, substitution, équation
+Exercice 89 :
+ Type : problème de pyramide
+ Consigne : compléter ou interpréter une pyramide de nombres
+ Notions utilisées : équation, somme, inconnue, raisonnement logique
+Exercice 90 :
+ Type : programme de calcul
+ Consigne : trouver le nombre de départ d’un programme
+ Notions utilisées : programme de calcul, mise en équation, opérations inverses, inconnue
+Exercice 91 :
+ Type : vrai ou faux
+ Consigne : analyser des affirmations mathématiques
+ Notions utilisées : équation, substitution, vérification, raisonnement logique
+Exercice 92 :
+ Type : problème de déplacement
+ Consigne : résoudre un problème avec des vitesses ou des distances
+ Notions utilisées : vitesse, distance, temps, équation, proportionnalité
+Exercice 93 :
+ Type : problème écologique
+ Consigne : résoudre une situation à partir d’une figure et d’une aire
+ Notions utilisées : aire, rectangle, expression littérale, équation, environnement
+Exercice 94 :
+ Type : géométrie
+ Consigne : trouver une valeur pour que deux figures aient le même périmètre
+ Notions utilisées : périmètre, rectangle, égalité, équation, inconnue
+Exercice 95 :
+ Type : multi-objectifs
+ Consigne : résoudre un problème de boîtes empilées
+ Notions utilisées : équation, comptage, empilement, proportion, raisonnement
+Exercice 96 :
+ Type : géométrie / partage
+ Consigne : trouver une position pour partager une figure en deux parties
+ Notions utilisées : aire, rectangle, partage, équation, proportion
+Exercice 97 :
+ Type : problème concret
+ Consigne : résoudre un problème de partage d’argent
+ Notions utilisées : équation, partage, somme, inconnue, raisonnement
+Exercice 98 :
+ Type : géométrie dans l’espace
+ Consigne : déterminer une valeur pour obtenir un volume donné
+ Notions utilisées : volume, parallélépipède rectangle, expression littérale, équation
+Compétences :
+résoudre des problèmes complexes
+traduire une situation en équation
+utiliser les équations en géométrie
+vérifier une solution
+organiser une démarche

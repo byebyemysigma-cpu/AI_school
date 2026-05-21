@@ -1,114 +1,47 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+116-117
 Objectif de la page :
-
+ Développer l’autonomie et la maîtrise du calcul littéral dans des exercices variés.
 Cours / Explication :
-
+ Ces pages renforcent les automatismes du calcul littéral et demandent davantage de raisonnement.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 47 :
+ Type : calcul
+ Consigne : simplifier et réduire des expressions
+ Notions utilisées : réduction algébrique, simplification, regroupement de termes semblables, calcul littéral
+Exercice 48 :
+ Type : développement
+ Consigne : développer des expressions plus complexes
+ Notions utilisées : distributivité, développement double, simplification algébrique
+Exercice 49 :
+ Type : factorisation
+ Consigne : factoriser des expressions algébriques
+ Notions utilisées : facteur commun, factorisation, transformation d’écriture
+Exercice 50 :
+ Type : démonstration
+ Consigne : prouver une propriété algébrique
+ Notions utilisées : démonstration, égalité d’expressions, développement, preuve mathématique
+Exercice 51 :
+ Type : problème
+ Consigne : modéliser une situation numérique
+ Notions utilisées : expression littérale, modélisation, variables, raisonnement
+Exercice 52 :
+ Type : logique
+ Consigne : analyser des affirmations mathématiques
+ Notions utilisées : logique, calcul littéral, contre-exemple, preuve
+Exercice 53 :
+ Type : problème complexe
+ Consigne : utiliser plusieurs outils du chapitre
+ Notions utilisées : développement, factorisation, modélisation, réduction, démonstration
+Compétences :
+simplifier une expression
+développer
+factoriser
+démontrer
+raisonner mathématiquement

@@ -1,114 +1,79 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+154-155
+Objectif de la page :
+ Utiliser la proportionnalité pour calculer des grandeurs.
+Cours / Explication :
+ Ces pages permettent d’utiliser la proportionnalité dans des situations de prix, de vitesse, de distance, d’échelle, de volume et de géométrie.
+Exercices :
+Exercice 25 :
+ Type : questions flash
+ Consigne : résoudre rapidement des problèmes de proportionnalité
+ Notions utilisées : proportionnalité, ratio, vitesse, durée, partage, calcul mental
+Exercice 26 :
+ Type : prix
+ Consigne : calculer le prix d’oranges vendues au kilogramme
+ Notions utilisées : prix au kilogramme, masse, proportionnalité, produit en croix
+Exercice 27 :
+ Type : recette
+ Consigne : calculer les quantités nécessaires pour préparer une boisson
+ Notions utilisées : proportionnalité, recette, dose, volume, rapport
+Exercice 28 :
+ Type : problème de masse
+ Consigne : calculer une masse totale à partir d’une quantité proportionnelle
+ Notions utilisées : masse, proportionnalité, produit en croix, calcul de quantité
+Exercice 29 :
+ Type : nutrition
+ Consigne : calculer une quantité de glucides ou de matière grasse dans une portion
+ Notions utilisées : proportionnalité, pour 100 g, masse, tableau nutritionnel
+Exercice 30 :
+ Type : vitesse
+ Consigne : calculer une vitesse moyenne ou une distance parcourue
+ Notions utilisées : vitesse moyenne, distance, temps, proportionnalité
+Exercice 31 :
+ Type : ratio
+ Consigne : déterminer des nombres à partir d’un ratio donné
+ Notions utilisées : ratio, proportionnalité, partage, équivalence de rapports
+Exercice 32 :
+ Type : consommation
+ Consigne : calculer un volume d’essence consommé ou restant
+ Notions utilisées : consommation, distance, volume, proportionnalité
+Exercice 33 :
+ Type : carte / distance
+ Consigne : utiliser une carte pour estimer une distance réelle
+ Notions utilisées : échelle, carte, distance réelle, distance mesurée, proportionnalité
+Exercice 34 :
+ Type : vitesse
+ Consigne : calculer un temps de parcours à partir d’une vitesse moyenne
+ Notions utilisées : vitesse, distance, temps, proportionnalité, unités
+Exercice 35 :
+ Type : chantier
+ Consigne : calculer un nombre d’ouvriers ou une durée de chantier
+ Notions utilisées : proportionnalité, durée, nombre d’ouvriers, productivité, raisonnement
+Exercice 36 :
+ Type : débit
+ Consigne : calculer le volume d’eau rejeté par un fleuve en une durée donnée
+ Notions utilisées : débit, volume, temps, proportionnalité, conversion
+Exercice 37 :
+ Type : géométrie
+ Consigne : calculer des longueurs d’arcs de cercle
+ Notions utilisées : cercle, rayon, angle, proportionnalité, longueur d’arc
+Exercice 38 :
+ Type : problème de trajet
+ Consigne : calculer le temps nécessaire à des pigeons voyageurs pour rentrer
+ Notions utilisées : vitesse, distance, temps, proportionnalité, conversion
+Exercice 39 :
+ Type : top chrono
+ Consigne : calculer une distance parcourue lors d’une course
+ Notions utilisées : vitesse moyenne, durée, distance, proportionnalité, unités
+Compétences :
+utiliser la proportionnalité dans des problèmes concrets
+calculer avec vitesses, distances et durées
+utiliser une échelle
+calculer des quantités proportionnelles
+résoudre des problèmes de grandeurs

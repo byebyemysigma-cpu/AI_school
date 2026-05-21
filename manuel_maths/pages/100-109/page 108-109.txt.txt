@@ -1,114 +1,60 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+108-109
 Objectif de la page :
-
+ Développer ses compétences en calcul littéral à travers des exercices variés.
 Cours / Explication :
-
+ Ces pages permettent d’appliquer les méthodes de calcul littéral dans des exercices plus complets, en mobilisant modélisation, développement, factorisation et raisonnement.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 13 :
+ Type : calcul
+ Consigne : calculer la valeur d’expressions littérales
+ Notions utilisées : substitution, calcul numérique, priorités opératoires, expressions algébriques
+Exercice 14 :
+ Type : écriture mathématique
+ Consigne : écrire une expression correspondant à une situation
+ Notions utilisées : modélisation, variables, langage mathématique, expression littérale
+Exercice 15 :
+ Type : développement
+ Consigne : développer des expressions algébriques
+ Notions utilisées : distributivité, développement, simplification algébrique
+Exercice 16 :
+ Type : factorisation
+ Consigne : factoriser des expressions
+ Notions utilisées : facteur commun, factorisation, distributivité
+Exercice 17 :
+ Type : réduction
+ Consigne : simplifier des expressions littérales
+ Notions utilisées : réduction, regroupement de termes semblables, calcul algébrique
+Exercice 18 :
+ Type : comparaison
+ Consigne : vérifier si deux expressions sont égales
+ Notions utilisées : égalité algébrique, développement, simplification, démonstration
+Exercice 19 :
+ Type : problème
+ Consigne : modéliser une situation concrète avec une expression littérale
+ Notions utilisées : modélisation, expression algébrique, variables, raisonnement
+Exercice 20 :
+ Type : problème
+ Consigne : résoudre un problème de calcul littéral
+ Notions utilisées : expression littérale, modélisation, calcul numérique, raisonnement
+Exercice 21 :
+ Type : raisonnement
+ Consigne : analyser une affirmation mathématique
+ Notions utilisées : preuve, contre-exemple, égalité d’expressions, raisonnement logique
+Exercice 22 :
+ Type : problème complexe
+ Consigne : utiliser plusieurs notions du chapitre dans un exercice complet
+ Notions utilisées : calcul littéral, développement, factorisation, réduction, modélisation, raisonnement mathématique
+Compétences :
+utiliser les expressions littérales
+développer
+factoriser
+réduire
+modéliser une situation
+démontrer une égalité algébrique

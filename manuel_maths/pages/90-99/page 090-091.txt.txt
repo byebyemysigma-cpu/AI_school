@@ -1,114 +1,79 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+90-91
 Objectif de la page :
-
+ Réviser et consolider les notions du chapitre sur les puissances.
 Cours / Explication :
-
+ Ces pages permettent de faire le point sur les notions essentielles du chapitre : notation puissance, puissances de 10, notation scientifique et calculs avec puissances.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 58 :
+ Type : révision de cours
+ Consigne : vérifier ses connaissances sur les définitions et écritures des puissances
+ Notions utilisées : puissance, exposant, base, écriture exponentielle, calcul numérique, notation scientifique
+Exercice 59 :
+ Type : révision de cours
+ Consigne : identifier des égalités correctes sur les puissances
+ Notions utilisées : puissances, propriétés numériques, calcul mental, écriture exponentielle
+Exercice 60 :
+ Type : révision de cours
+ Consigne : compléter des écritures avec puissances de 10
+ Notions utilisées : puissances de 10, exposants positifs et négatifs, écriture décimale, conversion
+Exercice 61 :
+ Type : révision de cours
+ Consigne : reconnaître la notation scientifique correcte
+ Notions utilisées : notation scientifique, coefficient décimal, puissance de 10, écriture normalisée
+Exercice 62 :
+ Type : révision de cours
+ Consigne : effectuer des calculs avec puissances de 10
+ Notions utilisées : multiplication de puissances, division, exposants, simplification
+Exercice 63 :
+ Type : écriture mathématique
+ Consigne : écrire des expressions sous forme de puissance
+ Notions utilisées : écriture exponentielle, facteurs identiques, base, exposant
+Exercice 64 :
+ Type : calcul
+ Consigne : donner l’écriture décimale de puissances
+ Notions utilisées : calcul numérique, puissances, écriture décimale, zéros
+Exercice 65 :
+ Type : conversion
+ Consigne : donner l’écriture décimale de nombres exprimés avec puissances
+ Notions utilisées : puissances de 10, conversion numérique, notation exponentielle
+Exercice 66 :
+ Type : calcul
+ Consigne : recopier et compléter des calculs
+ Notions utilisées : puissances, calcul numérique, égalités, simplification
+Exercice 67 :
+ Type : vérification
+ Consigne : vérifier des calculs de puissances
+ Notions utilisées : calcul de puissances, vérification, raisonnement mathématique
+Exercice 68 :
+ Type : calcul sans calculatrice
+ Consigne : calculer des expressions avec puissances
+ Notions utilisées : priorités opératoires, puissances, addition, soustraction, multiplication
+Exercice 69 :
+ Type : problème
+ Consigne : modéliser une distance parcourue
+ Notions utilisées : vitesse, durée, distance, puissances, ordre de grandeur
+Exercice 70 :
+ Type : dénombrement
+ Consigne : calculer un nombre de combinaisons possibles
+ Notions utilisées : dénombrement, puissances, multiplication répétée, combinatoire
+Exercice 71 :
+ Type : raisonnement
+ Consigne : résoudre un problème de coloriage / combinaison
+ Notions utilisées : logique, combinatoire, puissances, organisation de cas
+Exercice 72 à 84 :
+ Type : révision multi-objectifs
+ Consigne : réviser notation puissance, puissances de 10 et notation scientifique
+ Notions utilisées : puissances, notation scientifique, écriture exponentielle, conversions, calcul numérique
+Compétences :
+réviser tout le chapitre
+manipuler les puissances
+utiliser les puissances de 10
+écrire en notation scientifique
+résoudre des problèmes de dénombrement

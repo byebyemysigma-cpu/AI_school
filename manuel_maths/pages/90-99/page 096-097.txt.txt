@@ -1,114 +1,55 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+96-97
 Objectif de la page :
-
+ Réinvestir les notions du chapitre dans des activités transversales, jeux et problèmes.
 Cours / Explication :
-
+ Ces pages mobilisent les puissances dans des contextes ludiques, scientifiques et appliqués.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 109 :
+ Type : modélisation scientifique
+ Consigne : exploiter les distances des planètes et la loi de Titius-Bode
+ Notions utilisées : puissances de 10, notation scientifique, distances astronomiques, comparaison de grandeurs, modélisation mathématique
+Exercice 110 :
+ Type : raisonnement / problème concret
+ Consigne : résoudre un problème de déplacement progressif
+ Notions utilisées : fractions, raisonnement logique, modélisation, suite de déplacements
+Exercice 111 :
+ Type : jeu mathématique
+ Consigne : exploiter une somme utilisant des puissances
+ Notions utilisées : puissances, calcul numérique, logique, décomposition
+Exercice 112 :
+ Type : problème ouvert
+ Consigne : rechercher des entiers vérifiant une condition donnée
+ Notions utilisées : puissances, équations simples, essais, raisonnement logique
+Exercice 113 :
+ Type : jeu mathématique
+ Consigne : observer une croissance régulière
+ Notions utilisées : suites, puissances, croissance exponentielle, dénombrement
+Exercice 114 :
+ Type : défi / algorithmique
+ Consigne : compléter un tableau de puissances
+ Notions utilisées : puissances, logique numérique, régularités
+Exercice 115 :
+ Type : frise chronologique
+ Consigne : construire une représentation chronologique avec puissances
+ Notions utilisées : puissances de 10, repérage temporel, ordres de grandeur, chronologie
+Exercice 117 :
+ Type : tableau / conversions
+ Consigne : compléter un tableau d’unités scientifiques
+ Notions utilisées : puissances de 10, préfixes, symboles scientifiques, conversions
+Exercice 118 :
+ Type : ordre de grandeur
+ Consigne : comparer des tailles extrêmes
+ Notions utilisées : notation scientifique, puissances de 10, comparaison d’échelles
+Compétences :
+mobiliser les notions dans des contextes variés
+raisonner dans des jeux mathématiques
+exploiter des données scientifiques
+comparer des ordres de grandeur
+structurer une démarche logique

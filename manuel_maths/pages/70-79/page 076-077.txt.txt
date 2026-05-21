@@ -1,114 +1,29 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Pages :
+76-77
 Objectif de la page :
-
+ Utiliser un logiciel pour résoudre des activités avec des fractions, des calculs, de la géométrie et des algorithmes.
 Cours / Explication :
-
+ Ces pages proposent des activités numériques. Les élèves utilisent un tableur, un logiciel de géométrie ou un programme pour vérifier des calculs, représenter des figures et explorer des propriétés.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 1 :
+ Type : activité tableur
+ Consigne : compléter une feuille de calcul pour déterminer des scores dans un jeu
+ Notions utilisées : tableur, fractions, multiplication, addition, formule de calcul, score, proportion
+Exercice 2 :
+ Type : activité géométrie
+ Consigne : calculer un périmètre et une aire puis vérifier avec un logiciel
+ Notions utilisées : fractions, longueur, aire, périmètre, rectangle, carré, calcul fractionnaire
+Exercice 3 :
+ Type : activité géométrie
+ Consigne : construire un triangle et découvrir les médianes
+ Notions utilisées : triangle, médiane, milieu d’un segment, géométrie dynamique, conjecture, égalités de longueurs
+Exercice 4 :
+ Type : activité algorithme
+ Consigne : utiliser un algorithme pour estimer la racine carrée d’un nombre
+ Notions utilisées : algorithme de Héron, racine carrée, approximation, moyenne, division, calcul numérique
+Compétences :
+utiliser un tableur
+écrire et utiliser des formules
+calculer des périmètres et des aires avec des fractions
+construire une figure géométrique
+utiliser un algorithme de calcul

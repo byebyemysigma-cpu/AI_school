@@ -1,114 +1,67 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+180-181
+Objectif de la page :
+ Réviser l’ensemble des notions du chapitre sur les statistiques et les probabilités.
+Cours / Explication :
+ Ces pages permettent de réinvestir les notions de moyenne, médiane, lecture de tableaux, lecture de graphiques et probabilités simples dans des exercices de synthèse.
+Exercices :
+Exercice 41 :
+ Type : statistiques
+ Consigne : calculer la masse moyenne d’une série d’œufs et déterminer à partir de quelle masse un œuf change de catégorie.
+ Notions utilisées : moyenne, série statistique, somme des valeurs, division, interprétation de résultats
+Exercice 42 :
+ Type : températures
+ Consigne : calculer la médiane puis la moyenne d’une série de températures relevées dans plusieurs villes.
+ Notions utilisées : moyenne, médiane, classement des données, série statistique, comparaison
+Exercice 43 :
+ Type : tableau statistique
+ Consigne : calculer la moyenne et la médiane d’une série présentée dans un tableau d’effectifs.
+ Notions utilisées : effectifs, moyenne pondérée, médiane, tableau statistique, organisation de données
+Exercice 44 :
+ Type : statistiques / jeu
+ Consigne : comparer les résultats de deux joueurs à partir de la médiane de leurs scores.
+ Notions utilisées : médiane, comparaison de séries statistiques, classement des valeurs, interprétation
+Exercice 45 :
+ Type : lecture graphique
+ Consigne : analyser un graphique représentant les dépenses mensuelles d’une famille.
+ Notions utilisées : graphique en barres, moyenne, médiane, lecture graphique, interprétation de données
+Exercice 46 :
+ Type : statistiques
+ Consigne : exploiter des réponses d’élèves concernant le nombre de SMS envoyés quotidiennement.
+ Notions utilisées : moyenne, effectifs, série statistique, tableau, interprétation
+Exercice 47 :
+ Type : sécurité routière
+ Consigne : analyser un tableau de vitesses automobiles et répondre à des questions statistiques.
+ Notions utilisées : tableau statistique, lecture de données, comparaison, interprétation
+Exercice 48 :
+ Type : diagramme circulaire
+ Consigne : exploiter un diagramme de répartition des élèves d’un collège.
+ Notions utilisées : proportions, diagramme circulaire, lecture graphique, pourcentages, comparaison
+Exercice 49 :
+ Type : statistiques linguistiques
+ Consigne : lire et analyser un graphique sur les langues parlées à l’école maternelle.
+ Notions utilisées : statistiques, graphique, comparaison, interprétation de données
+Exercice 50 :
+ Type : probabilités
+ Consigne : calculer des probabilités simples de tirage dans un sac contenant plusieurs boules.
+ Notions utilisées : probabilité simple, cas favorables, cas possibles, fraction, expérience aléatoire
+Exercice 51 :
+ Type : probabilités
+ Consigne : comparer plusieurs probabilités associées à différents événements.
+ Notions utilisées : événements, probabilités, comparaison, valeurs entre 0 et 1
+Exercice 52 :
+ Type : probabilités / nombres
+ Consigne : calculer les probabilités d’obtenir un nombre pair, impair, multiple ou premier.
+ Notions utilisées : probabilités, divisibilité, nombres premiers, expérience aléatoire, équiprobabilité
+Compétences :
+calculer une moyenne
+déterminer une médiane
+lire un tableau statistique
+interpréter un graphique
+calculer une probabilité simple

@@ -1,114 +1,49 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+78-79
 Objectif de la page :
-
+ Résoudre des tâches complexes pour terminer le chapitre sur les nombres en écriture fractionnaire, puis introduire le chapitre suivant sur les puissances.
 Cours / Explication :
-
+ La page 78 propose des tâches complexes qui demandent d’organiser les informations, d’extraire des données et d’utiliser les fractions dans des situations concrètes. La page 79 introduit le chapitre 3 sur les puissances.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Exercice 1 :
+ Type : tâche complexe
+ Consigne : déterminer la production de sucre dans les départements d’outre-mer
+ Notions utilisées : fractions, proportions, diagramme circulaire, lecture de documents, production, comparaison, calcul fractionnaire
+Exercice 2 :
+ Type : tâche complexe
+ Consigne : résoudre un problème de quantité d’eau nécessaire pour du ciment
+ Notions utilisées : proportionnalité, fractions, volume, multiplication, division, raisonnement concret
+Compétences :
+lire et exploiter plusieurs documents
+utiliser des fractions dans une tâche complexe
+calculer une proportion
+organiser un raisonnement
+résoudre un problème concret
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+78-79
 Objectif de la page :
-
+ Découvrir le nouveau chapitre sur les puissances.
 Cours / Explication :
-
+ Cette page introduit le chapitre 3. Les élèves vont apprendre à utiliser la notation puissance, à calculer avec des puissances de 10 et à utiliser la notation scientifique.
 Exercices :
+Exercice d’introduction :
+ Type : découverte
+ Consigne : observer le thème du chapitre et les objectifs à venir
+ Notions utilisées : puissances, puissances de 10, notation scientifique, écriture des grands nombres et petits nombres
+Compétences :
+découvrir la notation puissance
+utiliser les puissances de 10
+comprendre l’intérêt de la notation scientifique
 
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :

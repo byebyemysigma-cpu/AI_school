@@ -1,114 +1,50 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Page :
+169
+Objectif de la page :
+ Découvrir le chapitre sur les statistiques et les probabilités.
+Cours / Explication :
+ Cette page introduit les notions de statistiques et de probabilités. Les élèves vont apprendre à calculer et interpréter des caractéristiques de position, à utiliser des tableaux et graphiques, et à calculer des probabilités dans des situations simples.
+Exercices :
+Exercice d’introduction :
+ Type : découverte
+ Consigne : observer le thème du chapitre et les objectifs à venir
+ Notions utilisées : statistiques, probabilités, tableaux, graphiques, données, expérience aléatoire
+Compétences :
+découvrir les statistiques
+organiser des données
+lire des tableaux et graphiques
+comprendre une probabilité simple
 
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Page :
+168
+Objectif de la page :
+ Résoudre une tâche complexe en utilisant la proportionnalité.
+Cours / Explication :
+ Cette page propose une situation concrète autour de panneaux solaires. Il faut exploiter plusieurs documents pour calculer une production électrique et une recette liée à cette production.
+Exercices :
+Exercice 1 :
+ Type : tâche complexe
+ Consigne : estimer la somme d’argent qu’une agricultrice peut gagner avec des panneaux photovoltaïques
+ Notions utilisées : proportionnalité, aire, production électrique, prix de vente, lecture de documents, calcul de grandeurs
+Exercice 2 :
+ Type : problème DUDU
+ Consigne : résoudre un problème de vitesse moyenne avec une donnée manquante
+ Notions utilisées : vitesse, distance, temps, proportionnalité, raisonnement
+Compétences :
+exploiter plusieurs documents
+calculer une aire
+utiliser une production proportionnelle
+résoudre une tâche complexe
+justifier une démarche

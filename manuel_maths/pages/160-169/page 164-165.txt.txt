@@ -1,114 +1,71 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+164-165
+Objectif de la page :
+ Utiliser la proportionnalité, les pourcentages, les vitesses et les échelles dans des exercices variés.
+Cours / Explication :
+ Ces pages permettent de réinvestir les notions du chapitre dans des problèmes concrets, des jeux mathématiques et des devoirs maison.
+Exercices :
+Exercice 99 :
+ Type : problème de taux
+ Consigne : calculer un pourcentage de réussite ou de variation à partir de données statistiques
+ Notions utilisées : pourcentage, proportion, effectif, comparaison, calcul de taux
+Exercice 100 :
+ Type : problème de partage
+ Consigne : déterminer des proportions dans un tableau ou une répartition
+ Notions utilisées : proportionnalité, fraction, partage, lecture de données, pourcentage
+Exercice 101 :
+ Type : pourcentage / raisonnement
+ Consigne : analyser deux variations successives et montrer qu’elles ne se compensent pas forcément
+ Notions utilisées : pourcentage d’augmentation, pourcentage de diminution, coefficient multiplicateur, contre-exemple
+Exercice 102 :
+ Type : soldes
+ Consigne : comparer un prix soldé avec un prix normal et justifier une affirmation
+ Notions utilisées : réduction, pourcentage, prix initial, prix final, comparaison
+Exercice 103 :
+ Type : problème en anglais
+ Consigne : utiliser des données de consommation pour calculer une quantité ou un coût
+ Notions utilisées : proportionnalité, consommation, distance, volume, conversion, lecture en anglais
+Exercice 104 :
+ Type : problème de mesure
+ Consigne : déterminer une diagonale ou une longueur à partir d’informations données
+ Notions utilisées : proportionnalité, longueur, comparaison, mesure, raisonnement
+Exercice 105 :
+ Type : histoire des maths
+ Consigne : estimer une masse à partir d’une pièce de monnaie et d’informations de proportionnalité
+ Notions utilisées : proportionnalité, masse, estimation, pièce, comparaison
+Exercice 106 :
+ Type : jeu mathématique
+ Consigne : résoudre un problème de chats et de souris en utilisant une relation proportionnelle
+ Notions utilisées : proportionnalité, quantité, temps, raisonnement logique
+Exercice 107 :
+ Type : problème de vitesse
+ Consigne : déterminer un temps ou une distance à partir d’une vitesse moyenne
+ Notions utilisées : vitesse, distance, temps, proportionnalité, conversion
+Exercice 108 :
+ Type : défi
+ Consigne : résoudre une énigme de balance avec des masses inconnues
+ Notions utilisées : proportionnalité, équilibre, masse, logique, raisonnement
+Exercice 109 :
+ Type : énigme
+ Consigne : résoudre une situation de remplissage avec plusieurs robinets
+ Notions utilisées : débit, temps, proportionnalité, partage de travail, raisonnement
+Exercice 110 :
+ Type : devoir maison / carte
+ Consigne : utiliser une carte numérique pour calculer une vitesse moyenne de trajet
+ Notions utilisées : carte, distance, durée, vitesse moyenne, proportionnalité
+Exercice 111 :
+ Type : devoir maison / sciences
+ Consigne : étudier la chute des corps à partir d’une formule ou d’un tableau
+ Notions utilisées : distance, temps, graphique, proportionnalité ou non-proportionnalité, formule
+Compétences :
+calculer des pourcentages
+utiliser la vitesse moyenne
+raisonner avec des débits
+exploiter une carte ou un graphique
+résoudre des problèmes concrets

@@ -1,114 +1,40 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Pages :
+228-229
+Objectif de la page :
+ Applications finales, jeux et devoirs.
+Cours / Explication :
+ Dernière double page du chapitre avec activités concrètes, jeux et défis.
+Exercices :
+Exercice 91
+ Rangement d’une batte de baseball.
+Exercice 92
+ Construire une pyramide.
+Exercice 93 : Écologie autour de moi
+ Panneaux solaires.
+Exercice 94 : En bord de rivière
+ Triangle et aire.
+Exercice 95 (anglais)
+ Diagonal in inches.
+Exercice 96 : Je fais ma story
+ Pyramide du Louvre.
+Jeux mathématiques
+Exercice 97
+ Puzzle de Pythagore.
+Exercice 98
+ Combiner différentes longueurs.
+Exercice 99
+ Énigme.
+Devoirs à la maison
+Exercice 100
+ Escargot de Pythagore.
+Exercice 101
+ Approcher une racine carrée.
+Compétences :
+réinvestir le chapitre
+résoudre des défis
+modéliser
+chercher

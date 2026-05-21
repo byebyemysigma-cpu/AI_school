@@ -1,114 +1,68 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+160-161
+Objectif de la page :
+ Résoudre des problèmes en utilisant la proportionnalité, les graphiques, les grandeurs et les pourcentages.
+Cours / Explication :
+ Ces pages permettent de réutiliser les notions du chapitre dans des problèmes concrets : tableaux de proportionnalité, lecture de graphiques, calculs de grandeurs, pourcentages, réductions et problèmes multi-objectifs.
+Exercices :
+Exercice 77 :
+ Type : problème écologique
+ Consigne : compléter un tableau de consommation d’eau et calculer une économie d’eau sur une année
+ Notions utilisées : proportionnalité, tableau, débit, durée, consommation d’eau, conversion de temps
+Exercice 78 :
+ Type : graphique / trajet
+ Consigne : lire un graphique de trajet pour déterminer des horaires, distances et vitesse moyenne
+ Notions utilisées : lecture graphique, distance, temps, vitesse moyenne, proportionnalité, interprétation de données
+Exercice 79 :
+ Type : problème de chantier
+ Consigne : utiliser un tableau pour calculer une durée de travail et un montant total
+ Notions utilisées : proportionnalité, surface, temps, tarif horaire, tableau, calcul de coût
+Exercice 80 :
+ Type : problème nutritionnel
+ Consigne : calculer une quantité totale de sucre à partir d’une étiquette alimentaire
+ Notions utilisées : proportionnalité, lecture d’étiquette, masse, conversion grammes/kilogrammes, calcul de quantité
+Exercice 81 :
+ Type : conversion de monnaie
+ Consigne : convertir une somme en yens en euros et vérifier une affirmation
+ Notions utilisées : proportionnalité, taux de change, conversion, division, vérification
+Exercice 82 :
+ Type : pourcentage / élections
+ Consigne : calculer un pourcentage de participation et un nombre de voix à partir de données électorales
+ Notions utilisées : pourcentage, effectif total, proportion, valeur partielle, calcul électoral
+Exercice 83 :
+ Type : pourcentage / évolution de prix
+ Consigne : analyser l’effet de plusieurs augmentations sur le prix de revient du pain
+ Notions utilisées : pourcentage d’augmentation, proportion, prix de revient, comparaison, raisonnement
+Exercice 84 :
+ Type : soldes
+ Consigne : calculer une réduction sur des vêtements et déterminer une réduction maximale
+ Notions utilisées : pourcentage de réduction, prix initial, prix final, comparaison de réductions, calcul de prix
+Exercice 85 :
+ Type : réduction successive
+ Consigne : calculer l’évolution du prix d’un article qui baisse chaque semaine
+ Notions utilisées : pourcentage de baisse, coefficient multiplicateur, évolutions successives, prix final
+Exercice 86 :
+ Type : problème multi-objectifs
+ Consigne : utiliser des données sur un satellite pour calculer une durée ou une distance
+ Notions utilisées : vitesse, distance, temps, proportionnalité, conversion d’unités, calcul de durée
+Exercice 87 :
+ Type : problème multi-objectifs
+ Consigne : utiliser des données touristiques pour calculer un nombre de personnes ou une durée moyenne
+ Notions utilisées : proportionnalité, moyenne, durée, fréquentation, lecture de données
+Exercice 88 :
+ Type : problème multi-objectifs
+ Consigne : utiliser un plan et une échelle pour comparer des distances entre plusieurs habitations
+ Notions utilisées : échelle, distance réelle, distance sur plan, proportionnalité, comparaison
+Compétences :
+résoudre des problèmes de proportionnalité
+lire et exploiter un graphique
+calculer une vitesse moyenne
+manipuler des pourcentages
+utiliser une échelle
+interpréter des données concrètes

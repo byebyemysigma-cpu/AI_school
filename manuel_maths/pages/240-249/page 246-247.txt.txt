@@ -1,114 +1,86 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+242–243
+Objectif 3 : Je connais et j’utilise le cosinus d’un angle aigu d’un triangle rectangle
+Je comprends
+1
+ Calculer l’angle BCA dans un triangle rectangle :
+identifier hypoténuse
+écrire le cosinus
+utiliser arccos à la calculatrice
+2
+ Calculer longueur BC :
+identifier côté adjacent
+écrire formule du cosinus
+isoler inconnue
 
-Objectif de la page 
+Je m’échauffe
+Question flash 26
+ Exprimer :
+cos(AKP)
+cos(APK)
+ avec les lettres.
+Question flash 27
+ Calculatrice :
+ donner valeur approchée :
+cos(30°)
+cos(60°)
+cos(80°)
+cos(15°)
+cos(75°)
+Dire si le cosinus est proportionnel à l’angle.
+Question flash 28
+ Retrouver angle connaissant cosinus :
+0,2
+0,5
+0,4
+0,75
+0,133
+1,2
+Question flash 29
+ Triangle FHG :
+ calculer angle FHG puis angle HFG.
 
-Cours  Explication 
+Je m’entraîne 1
+Exercice 30
+ Triangle rectangle :
+ calculer BC avec cos(BCA)=25° et AC connu.
+Exercice 31
+ Triangles donnés :
+ calculer certains angles.
+ Dire si impossible selon données.
+Exercice 32
+ Construire triangle rectangle avec cos(angle) imposé.
+Exercice 33
+ Calculer toutes longueurs possibles dans triangles.
+ Dire si calcul impossible.
 
-Exercices 
+Je m’entraîne 2
+Exercice 34
+ Triangle rectangle ABC.
+ Construire autre triangle avec même cosinus.
+ Mesurer angle donnant cos = 3/2 ? (analyse critique)
+Exercice 35
+ Triangle rectangle FGH :
+calculer angle FHG
+calculer FG sans Pythagore
+Exercice 36 – Les maths autour de moi
+ Terrasse :
+ pente de 2 cm par mètre.
+ Calculer angle avec l’horizontale.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Top chrono 37
+Deux triangles rectangles :
+calculer AB
+calculer angle RTP
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Compétences travaillées
+identifier hypoténuse / adjacent
+utiliser cosinus
+calculer angle
+calculer longueur

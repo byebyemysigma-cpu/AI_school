@@ -1,114 +1,28 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+120-121
 Objectif de la page :
-
+ Utiliser des outils numériques pour approfondir le calcul littéral.
 Cours / Explication :
-
+ Ces pages proposent des activités numériques permettant de manipuler les expressions littérales, tester des égalités, observer des variations et automatiser des calculs.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Activité 1 :
+ Type : activité tableur
+ Consigne : compléter une feuille de calcul pour tester des expressions littérales
+ Notions utilisées : expression littérale, substitution de valeurs, tableur, calcul numérique, automatisation de calculs, égalité d’expressions
+Activité 2 :
+ Type : activité numérique
+ Consigne : observer l’évolution d’expressions selon différentes valeurs
+ Notions utilisées : variables, calcul littéral, variation d’une expression, modélisation numérique
+Activité 3 :
+ Type : algorithmique
+ Consigne : créer un programme pour calculer automatiquement une expression
+ Notions utilisées : algorithme, calcul littéral, variables, automatisation, logique informatique
+Compétences :
+utiliser un tableur
+tester une expression littérale
+automatiser un calcul
+utiliser des outils numériques

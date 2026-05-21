@@ -1,114 +1,95 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+84-85
 Objectif de la page :
-
+ Apprendre à connaître et utiliser la notation puissance.
 Cours / Explication :
-
+ Ces pages apprennent aux élèves à écrire un produit de facteurs identiques sous forme de puissance, à calculer des puissances et à résoudre des problèmes utilisant la notation puissance.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 1 :
+ Type : questions flash
+ Consigne : répondre rapidement à des questions sur les puissances
+ Notions utilisées : puissance, exposant, base, calcul de puissances, écriture exponentielle, nombres entiers
+Exercice 2 :
+ Type : calcul
+ Consigne : recopier et compléter des égalités avec des puissances
+ Notions utilisées : multiplication répétée, écriture puissance, exposant, base, calcul numérique
+Exercice 3 :
+ Type : écriture mathématique
+ Consigne : écrire chaque produit sous forme de puissance
+ Notions utilisées : produit de facteurs identiques, puissance positive, base entière, simplification d’écriture
+Exercice 4 :
+ Type : simplification
+ Consigne : écrire plus simplement des expressions répétitives
+ Notions utilisées : notation puissance, regroupement de facteurs, écriture exponentielle, calcul algébrique
+Exercice 5 :
+ Type : problème
+ Consigne : modéliser un partage en cascade avec une puissance
+ Notions utilisées : croissance exponentielle, multiplication répétée, puissance, situation concrète, raisonnement mathématique
+Exercice 6 :
+ Type : calcul
+ Consigne : calculer des puissances
+ Notions utilisées : calcul de puissances, base entière, exposant, multiplication répétée
+Exercice 7 :
+ Type : calcul
+ Consigne : effectuer des calculs numériques avec puissances
+ Notions utilisées : puissances, calcul numérique, multiplication, ordre des opérations
+Exercice 8 :
+ Type : calcul
+ Consigne : calculer des expressions avec parenthèses et puissances
+ Notions utilisées : puissance, parenthèses, nombres relatifs, calcul numérique, priorités opératoires
+Exercice 9 :
+ Type : calcul
+ Consigne : recopier et compléter des égalités
+ Notions utilisées : puissances, égalités numériques, exposant, calcul mental
+Exercice 10 :
+ Type : problème scientifique
+ Consigne : modéliser la croissance de bactéries
+ Notions utilisées : croissance exponentielle, puissances de 2, multiplication répétée, modélisation, raisonnement
+Exercice 11 :
+ Type : calculatrice
+ Consigne : utiliser la calculatrice pour calculer des puissances
+ Notions utilisées : calculatrice, puissances, calcul numérique, exposants
+Exercice 12 :
+ Type : écriture mathématique
+ Consigne : écrire des nombres sous forme de puissance
+ Notions utilisées : écriture exponentielle, puissances, décomposition numérique, exposant
+Exercice 13 :
+ Type : problème
+ Consigne : déterminer une disposition ou un coloriage avec des puissances
+ Notions utilisées : puissances, organisation spatiale, croissance exponentielle, raisonnement logique
+Exercice 14 :
+ Type : problème concret
+ Consigne : modéliser un reboisement avec puissances
+ Notions utilisées : croissance exponentielle, puissances, multiplication répétée, modélisation
+Exercice 15 :
+ Type : problème concret
+ Consigne : étudier la croissance d’une population animale
+ Notions utilisées : croissance exponentielle, puissances, estimation, raisonnement mathématique
+Exercice 16 :
+ Type : calculatrice
+ Consigne : calculer puis classer des puissances
+ Notions utilisées : puissances, calcul numérique, ordre croissant, comparaison
+Exercice 17 :
+ Type : écriture mathématique
+ Consigne : écrire avec une puissance les nombres proposés
+ Notions utilisées : écriture exponentielle, puissances, décomposition numérique
+Exercice 18 :
+ Type : problème concret
+ Consigne : calculer un nombre de codes possibles
+ Notions utilisées : puissances, dénombrement, combinaison, multiplication répétée
+Exercice 19 :
+ Type : top chrono
+ Consigne : résoudre rapidement un problème utilisant les puissances
+ Notions utilisées : puissances, calcul mental, raisonnement rapide, modélisation
+Compétences :
+écrire un produit sous forme de puissance
+calculer une puissance
+modéliser une croissance exponentielle
+utiliser les puissances dans des problèmes
+comparer des puissances

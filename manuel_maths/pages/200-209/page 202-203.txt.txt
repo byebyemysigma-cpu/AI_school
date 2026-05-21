@@ -1,114 +1,79 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+202-203
+Objectif de la page :
+ Résoudre des problèmes complexes utilisant les translations et les triangles égaux.
+Cours / Explication :
+ Cette double page demande d’appliquer les notions du chapitre dans des situations variées et plus ouvertes.
+Exercices :
+Exercice 41 : Des poissons dans tous les sens
+ Type : translation / observation
+ Consigne : repérer quelles figures de poissons peuvent être obtenues par translation.
+ Notions utilisées : translation, orientation, observation
+Exercice 42 : Construction
+ Type : géométrie
+ Consigne : construire l’image d’une figure par translation sur quadrillage.
+ Notions utilisées : translation, construction, quadrillage
+Exercice 43 : Une étoile lettée
+ Type : raisonnement géométrique
+ Consigne : compléter des phrases décrivant les images de losanges par translation.
+ Notions utilisées : translation, losanges, repérage
+Exercice 44 : Triangles égaux ?
+ Type : démonstration
+ Consigne : déterminer si deux triangles sont égaux à partir des données fournies.
+ Notions utilisées : triangles égaux, justification
+Exercice 45 : Appliquer une propriété
+ Type : calcul / démonstration
+ Consigne : compléter des longueurs manquantes en utilisant les propriétés des triangles égaux.
+ Notions utilisées : triangles égaux, calcul géométrique
+Exercice 46 : Les maths autour de moi
+ Type : observation
+ Consigne : observer une image circulaire et identifier des triangles égaux.
+ Notions utilisées : triangles égaux, symétrie, géométrie
+Exercice 47 : Maçonnerie
+ Type : situation concrète
+ Consigne : analyser une situation réelle de construction en utilisant la géométrie.
+ Notions utilisées : triangles, angles, raisonnement
+Exercice 48 : Éléments d’un motif
+ Type : pavage
+ Consigne : identifier les translations permettant de construire un motif répété.
+ Notions utilisées : translation, pavage, vecteurs visuels
+Exercice 49 : Frise ou pavage
+ Type : construction géométrique
+ Consigne : construire une figure répétée par translations.
+ Notions utilisées : translation, frise
+Exercice 50 : Décor d’oiseau
+ Type : reproduction géométrique
+ Consigne : reproduire un motif et le transformer par translation.
+ Notions utilisées : translation, reproduction
+Exercice 51 : Chaussures
+ Type : transformations
+ Consigne : identifier les transformations reliant plusieurs images.
+ Notions utilisées : translation, symétrie, transformations
+Exercice 52 : Planète Mars
+ Type : construction
+ Consigne : construire des points images par translation et analyser une configuration géométrique.
+ Notions utilisées : translation, carré, construction
+Exercice 53 : Raisonner et communiquer
+ Type : démonstration
+ Consigne : déterminer si deux triangles sont égaux et justifier.
+ Notions utilisées : triangles égaux, démonstration
+Exercice 54 : Des triangles égaux dans une figure
+ Type : analyse géométrique
+ Consigne : compléter un tableau de correspondances entre éléments homologues.
+ Notions utilisées : triangles égaux, côtés homologues, angles homologues
+Exercice 55 : Les maths autour de moi
+ Type : situation réelle
+ Consigne : utiliser les triangles égaux pour résoudre un problème appliqué.
+ Notions utilisées : triangles égaux, raisonnement, mesures
+Compétences :
+résoudre des problèmes
+appliquer les propriétés du chapitre
+construire des figures
+justifier un raisonnement
+analyser des motifs

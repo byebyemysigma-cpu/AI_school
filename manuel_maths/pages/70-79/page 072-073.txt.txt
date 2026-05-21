@@ -1,114 +1,63 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+72-73
 Objectif de la page :
-
+ Développer et utiliser ses compétences sur les nombres en écriture fractionnaire.
 Cours / Explication :
-
+ Ces pages permettent de travailler le raisonnement, le calcul et l’utilisation des fractions dans des situations plus complexes. Les élèves doivent organiser leurs calculs, choisir les bonnes opérations et justifier leurs réponses.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 123 :
+ Type : raisonnement
+ Consigne : résoudre un problème de vente et déterminer une somme totale
+ Notions utilisées : fractions d’une quantité, addition de fractions, multiplication, proportion, raisonnement
+Exercice 124 :
+ Type : problème
+ Consigne : calculer une quantité restante après plusieurs utilisations
+ Notions utilisées : fractions, soustraction de fractions, proportion d’un volume, partage, raisonnement
+Exercice 125 :
+ Type : problème
+ Consigne : calculer des quantités vendues puis restantes
+ Notions utilisées : fractions, multiplication d’une quantité par une fraction, soustraction, proportion
+Exercice 126 :
+ Type : calcul
+ Consigne : calculer une expression avec fractions et donner le résultat irréductible
+ Notions utilisées : ordre des opérations, addition, soustraction, multiplication, division, fraction irréductible
+Exercice 127 :
+ Type : calcul
+ Consigne : effectuer des calculs détaillés avec fractions
+ Notions utilisées : calcul fractionnaire, priorités opératoires, simplification, numérateur, dénominateur
+Exercice 128 :
+ Type : calcul
+ Consigne : effectuer plusieurs expressions avec fractions
+ Notions utilisées : addition de fractions, soustraction de fractions, multiplication, division, inverse, simplification
+Exercice 129 :
+ Type : pyramide
+ Consigne : compléter une pyramide de calculs avec des fractions
+ Notions utilisées : addition de fractions, dénominateur commun, calcul fractionnaire, simplification
+Exercice 130 :
+ Type : problème de collection
+ Consigne : calculer des proportions dans une collection de bandes dessinées
+ Notions utilisées : fractions, proportion, addition de fractions, soustraction, comparaison
+Exercice 131 :
+ Type : problème
+ Consigne : calculer des gains partagés dans un concours de chant
+ Notions utilisées : fractions d’une somme, partage, addition, soustraction, proportion
+Exercice 132 :
+ Type : tableur / diagramme circulaire
+ Consigne : utiliser un tableur pour calculer des fractions et construire un diagramme
+ Notions utilisées : fractions, tableur, diagramme circulaire, proportion, somme de fractions
+Exercice 133 :
+ Type : démonstration
+ Consigne : analyser des affirmations sur les nombres rationnels
+ Notions utilisées : nombre rationnel, fraction, carré, raisonnement, contre-exemple, démonstration
+Compétences :
+calculer avec des fractions
+respecter les priorités opératoires
+utiliser les fractions dans des problèmes
+raisonner et démontrer
+représenter des proportions avec un diagramme

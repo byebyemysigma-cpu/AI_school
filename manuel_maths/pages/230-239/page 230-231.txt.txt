@@ -1,114 +1,27 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+230-231
+Objectif de la page :
+ Utiliser un logiciel pour appliquer le théorème de Pythagore et préparer le chapitre suivant.
+Cours / Explication :
+ Double page d’activités numériques avec tableur, géométrie dynamique et programmation.
+Exercices :
+Activité 1 : La course
+ Type : tableur
+ Consigne : utiliser un tableur pour tester des valeurs et résoudre un problème de distances.
+Activité 2 : L’aire d’un hexagone
+ Type : géométrie dynamique
+ Consigne : construire un hexagone, faire une conjecture et calculer son aire.
+Activité 3 : Un testeur de triangles rectangles
+ Type : algorithmique
+ Consigne : créer un programme qui teste si un triangle est rectangle.
+Compétences :
+utiliser un tableur
+programmer
+modéliser
+expérimenter

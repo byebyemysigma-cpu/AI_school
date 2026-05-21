@@ -1,114 +1,42 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Page :
+123
 Objectif de la page :
-
+ Découvrir le chapitre sur les équations.
 Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+ Cette page introduit la notion d’équation et la recherche d’une valeur inconnue permettant de rendre une égalité vraie.
+Compétences :
+découvrir la notion d’équation
+comprendre la notion d’inconnue
+préparer la résolution d’équations
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+122
 Objectif de la page :
-
+ Réinvestir les notions du calcul littéral dans des tâches complexes.
 Cours / Explication :
-
+ Cette page propose des problèmes ouverts nécessitant modélisation, raisonnement et utilisation d’expressions algébriques.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Tâche complexe 1 :
+ Type : problème ouvert
+ Consigne : résoudre une situation nécessitant une modélisation algébrique
+ Notions utilisées : calcul littéral, modélisation, variables, développement, raisonnement mathématique
+Tâche complexe 2 :
+ Type : problème DUDU
+ Consigne : résoudre un défi mathématique de logique et calcul
+ Notions utilisées : logique, calcul littéral, raisonnement, organisation d’une démarche
+Compétences :
+mobiliser tout le chapitre
+modéliser une situation
+résoudre un problème complexe
+justifier une démarche

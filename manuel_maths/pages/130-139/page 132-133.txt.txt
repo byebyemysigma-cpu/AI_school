@@ -1,114 +1,95 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+132-133
+Objectif de la page :
+ Résoudre un problème en utilisant une équation.
+Cours / Explication :
+ Ces pages montrent comment choisir une inconnue, traduire un énoncé en équation, résoudre l’équation puis interpréter la solution dans le contexte du problème.
+Exercices :
+Exercice 38 :
+ Type : questions flash
+ Consigne : résoudre rapidement des petits problèmes avec une inconnue
+ Notions utilisées : mise en équation, inconnue, nombres entiers, calcul mental, résolution
+Exercice 39 :
+ Type : problème numérique
+ Consigne : trouver un nombre à partir d’une relation donnée
+ Notions utilisées : équation, inconnue, opérations inverses, traduction d’un énoncé
+Exercice 40 :
+ Type : géométrie
+ Consigne : déterminer des valeurs d’angles dans des figures
+ Notions utilisées : équation, angles, somme des angles d’un triangle, inconnue, calcul géométrique
+Exercice 41 :
+ Type : géométrie
+ Consigne : calculer des mesures d’angles dans un triangle
+ Notions utilisées : équation, triangle, angles, égalité, raisonnement géométrique
+Exercice 42 :
+ Type : problème numérique
+ Consigne : déterminer un nombre entier à partir d’une condition donnée
+ Notions utilisées : nombre entier, équation, double, somme, résolution
+Exercice 43 :
+ Type : problème numérique
+ Consigne : chercher un nombre entier vérifiant une relation
+ Notions utilisées : inconnue, quadruple, égalité, équation du premier degré
+Exercice 44 :
+ Type : problème numérique
+ Consigne : résoudre un problème avec un nombre diminué ou augmenté
+ Notions utilisées : mise en équation, expression littérale, opérations inverses
+Exercice 45 :
+ Type : problème numérique
+ Consigne : chercher des nombres entiers consécutifs
+ Notions utilisées : nombres consécutifs, inconnue, somme, équation
+Exercice 46 :
+ Type : problème numérique
+ Consigne : déterminer plusieurs nombres entiers consécutifs
+ Notions utilisées : nombres consécutifs, somme, équation, résolution algébrique
+Exercice 47 :
+ Type : problème numérique
+ Consigne : trouver des multiples consécutifs à partir d’une somme
+ Notions utilisées : multiples, nombres consécutifs, équation, inconnue
+Exercice 48 :
+ Type : problème concret
+ Consigne : résoudre un problème de points obtenus en mathématiques
+ Notions utilisées : moyenne, total de points, équation, vérification, interprétation
+Exercice 49 :
+ Type : géométrie
+ Consigne : calculer des dimensions d’un triangle ou d’une figure
+ Notions utilisées : équation, périmètre, longueurs, expression littérale, résolution
+Exercice 50 :
+ Type : géométrie
+ Consigne : trouver la valeur d’une longueur pour qu’une figure soit réalisable
+ Notions utilisées : rectangle, longueur, largeur, équation, contrainte géométrique
+Exercice 51 :
+ Type : problème concret
+ Consigne : déterminer le nombre de billets dans une tirelire
+ Notions utilisées : équation, monnaie, total, inconnue, calcul numérique
+Exercice 52 :
+ Type : géométrie
+ Consigne : vérifier si un triangle et un carré ont le même périmètre
+ Notions utilisées : périmètre, équation, longueurs, comparaison de figures
+Exercice 53 :
+ Type : géométrie
+ Consigne : déterminer une valeur pour que deux figures aient la même aire
+ Notions utilisées : aire, rectangle, carré, équation, expression littérale
+Exercice 54 :
+ Type : problème d’âge
+ Consigne : résoudre une situation avec l’âge d’un père et de son fils
+ Notions utilisées : âge, équation, inconnue, double, moitié, mise en équation
+Exercice 55 :
+ Type : géométrie
+ Consigne : calculer des dimensions dans un quadrilatère
+ Notions utilisées : périmètre, rectangle, équation, longueurs, expression littérale
+Exercice 56 :
+ Type : top chrono
+ Consigne : résoudre rapidement un problème d’achat avec une équation
+ Notions utilisées : prix, équation, inconnue, dépense, résolution rapide
+Compétences :
+choisir une inconnue
+mettre un problème en équation
+résoudre une équation
+vérifier une solution
+interpréter une réponse dans un contexte concret

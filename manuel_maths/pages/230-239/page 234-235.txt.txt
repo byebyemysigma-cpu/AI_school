@@ -1,114 +1,26 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+234-235
+Objectif de la page :
+ Découvrir et utiliser le théorème de Thalès.
+Cours / Explication :
+ Premiers exercices pour comprendre les proportions dans les triangles.
+Exercices :
+Activité 1 : Théorème de Thalès
+ Trouver une méthode pour déterminer le périmètre d’un triangle partiellement caché.
+Activité 2 : Calculer une longueur avec le théorème de Thalès
+ Application avec les pyramides d’Égypte.
+Activité 3 : Démontrer que des droites sont ou ne sont pas parallèles
+ Utiliser la réciproque de Thalès.
+Activité 4 : Cosinus d’un angle
+ Découverte du cosinus dans le triangle rectangle.
+Compétences :
+utiliser Thalès
+démontrer
+utiliser le cosinus
+raisonner

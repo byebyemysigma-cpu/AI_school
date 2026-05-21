@@ -1,114 +1,27 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+190-191
+Objectif de la page :
+ Découvrir une situation complexe liée aux transformations géométriques, en particulier la translation.
+Cours / Explication :
+ Cette double page introduit le nouveau chapitre à travers des problèmes concrets. L’élève doit mobiliser logique, lecture de données et premières notions de modélisation géométrique.
+Exercices :
+Exercice 1 : Limitation des gaz à effet de serre
+ Type : tâche complexe / modélisation
+ Consigne : analyser les données sur les émissions de gaz à effet de serre en France, comparer avec les objectifs annoncés et déterminer si la trajectoire semble cohérente avec les engagements pris.
+ Notions utilisées : lecture graphique, comparaison de données, proportions, interprétation, raisonnement
+Exercice 2 : Les problèmes DUDU
+ Type : logique / raisonnement
+ Consigne : résoudre un problème de logique proposé par les frères DUDU.
+ Notions utilisées : raisonnement logique, organisation des informations, déduction
+Compétences :
+lire un graphique
+comparer des données
+interpréter des résultats
+raisonner logiquement
+modéliser une situation

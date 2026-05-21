@@ -1,114 +1,35 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+192-193
+Objectif de la page :
+ Découvrir et manipuler la notion de translation.
+Cours / Explication :
+ Cette double page permet de comprendre comment une figure se déplace sans tourner ni changer de forme, puis d’utiliser cette propriété dans des constructions géométriques.
+Exercices :
+Activité 1 : Comprendre la notion de translation
+ Type : découverte géométrique
+ Consigne : observer le déplacement d’un téléphérique, repérer des positions successives et modéliser ce déplacement par une translation.
+ Notions utilisées : translation, déplacement, direction, sens, longueur, image d’un point
+Activité 2 : Utiliser un logiciel de géométrie pour conjecturer
+ Type : géométrie dynamique
+ Consigne : construire une figure, appliquer une translation et observer les propriétés conservées.
+ Notions utilisées : translation, conservation des longueurs, conservation des angles, parallélisme, logiciel de géométrie
+Activité 3 : Construire un parallélogramme à l’aide d’une translation
+ Type : construction géométrique
+ Consigne : construire l’image d’un point par translation et utiliser cette construction pour obtenir un parallélogramme.
+ Notions utilisées : translation, parallélogramme, image d’un point, géométrie plane
+Activité 4 : Manipuler ou utiliser un logiciel de géométrie pour conjecturer
+ Type : comparaison de figures
+ Consigne : observer plusieurs triangles, comparer leurs caractéristiques et formuler des conjectures sur l’égalité de triangles.
+ Notions utilisées : triangles égaux, comparaison d’angles, comparaison de longueurs, superposition
+Compétences :
+comprendre une translation
+construire une image par translation
+utiliser un logiciel de géométrie
+observer des propriétés géométriques
+formuler une conjecture

@@ -1,114 +1,31 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+118-119
 Objectif de la page :
-
+ Réinvestir toutes les notions du chapitre dans des tâches complexes.
 Cours / Explication :
-
+ Ces pages permettent d’utiliser toutes les notions de calcul littéral dans des problèmes plus ouverts et interdisciplinaires.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 54 :
+ Type : tâche complexe
+ Consigne : résoudre une situation concrète avec modélisation algébrique
+ Notions utilisées : calcul littéral, modélisation, variables, développement, factorisation, raisonnement
+Exercice 55 :
+ Type : tâche complexe
+ Consigne : résoudre un problème ouvert utilisant plusieurs expressions
+ Notions utilisées : expressions littérales, simplification, démonstration, logique, modélisation
+Exercice 56 :
+ Type : tâche complexe
+ Consigne : analyser une situation et construire une expression adaptée
+ Notions utilisées : modélisation algébrique, variables, développement, calcul littéral
+Compétences :
+mobiliser tout le chapitre
+résoudre des tâches complexes
+modéliser une situation
+démontrer une propriété
+organiser un raisonnement

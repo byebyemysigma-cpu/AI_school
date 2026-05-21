@@ -1,114 +1,70 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+64-65
 Objectif de la page :
-
+ Apprendre à multiplier des nombres en écriture fractionnaire.
 Cours / Explication :
-
+ Ces pages présentent la méthode pour multiplier des fractions. Les élèves apprennent à multiplier les numérateurs entre eux et les dénominateurs entre eux, puis à simplifier le résultat si nécessaire.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 38 :
+ Type : observation
+ Consigne : observer une situation pour comprendre la multiplication de fractions
+ Notions utilisées : multiplication de fractions, représentation d’une fraction, numérateur, dénominateur, calcul fractionnaire
+Exercice 39 :
+ Type : calcul
+ Consigne : effectuer des multiplications de fractions
+ Notions utilisées : multiplication de fractions, produit des numérateurs, produit des dénominateurs, simplification, fraction irréductible
+Exercice 40 :
+ Type : calcul mental
+ Consigne : effectuer rapidement des multiplications simples
+ Notions utilisées : calcul mental, fractions, multiplication, simplification
+Exercice 41 :
+ Type : méthode
+ Consigne : simplifier avant d’effectuer la multiplication
+ Notions utilisées : simplification avant calcul, facteurs communs, multiplication de fractions, division
+Exercice 42 :
+ Type : calcul
+ Consigne : effectuer plusieurs multiplications de fractions
+ Notions utilisées : multiplication, fractions, simplification, calcul fractionnaire
+Exercice 43 :
+ Type : questions flash
+ Consigne : vérifier les connaissances sur la multiplication de fractions
+ Notions utilisées : multiplication de fractions, méthode de calcul, raisonnement, écriture fractionnaire
+Exercice 44 :
+ Type : calcul
+ Consigne : effectuer des produits de fractions
+ Notions utilisées : produit de fractions, multiplication, simplification, quotient
+Exercice 45 :
+ Type : calcul mental
+ Consigne : simplifier rapidement des multiplications
+ Notions utilisées : calcul mental, simplification, multiplication, fractions
+Exercice 46 :
+ Type : vrai ou faux
+ Consigne : analyser des affirmations sur la multiplication de fractions
+ Notions utilisées : raisonnement logique, multiplication, vérification de calcul, fractions
+Exercice 47 :
+ Type : problème
+ Consigne : résoudre un problème utilisant la multiplication de fractions
+ Notions utilisées : fractions, multiplication, proportion, situation concrète, raisonnement mathématique
+Exercice 48 :
+ Type : problème
+ Consigne : appliquer la multiplication de fractions dans un contexte concret
+ Notions utilisées : multiplication de fractions, proportion, calcul fractionnaire, raisonnement
+Exercice 49 :
+ Type : calcul
+ Consigne : effectuer des calculs avec plusieurs multiplications
+ Notions utilisées : multiplication, fractions, simplification, ordre des opérations
+Exercice 50 :
+ Type : raisonnement
+ Consigne : expliquer une méthode de calcul
+ Notions utilisées : méthode de calcul, multiplication de fractions, raisonnement mathématique, justification
+Compétences :
+multiplier des fractions
+simplifier avant ou après un calcul
+utiliser la multiplication de fractions dans des problèmes
+vérifier un résultat

@@ -1,114 +1,44 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+224-225
+Objectif de la page :
+ Résoudre des problèmes complets avec le théorème de Pythagore.
+Cours / Explication :
+ Cette double page applique les notions du chapitre à des situations variées et concrètes.
+Exercices :
+Exercice 65
+ Problème avec demi-cercles et aires.
+Exercice 66
+ Retrouver une équation d’inconnue.
+Exercice 67
+ Comparer différents chemins possibles.
+Exercice 68
+ Parcours VTT.
+Exercice 69
+ Cerf-volant.
+Exercice 70
+ Calcul de périmètres.
+Exercice 71
+ Vrai ou faux avec situations concrètes.
+Exercice 72
+ Nature d’un solide.
+Exercice 73
+ Construire une étagère.
+Exercice 74
+ Tente et piquets.
+Exercice 75 : À vol d’oiseau
+ Distances entre villes.
+Exercice 76 : À l’ombre
+ Voiles d’ombrage.
+Exercice 77
+ Comparer plusieurs parcours.
+Compétences :
+résoudre des problèmes
+modéliser
+calculer
+raisonner

@@ -1,114 +1,109 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+60-61
 Objectif de la page :
-
+ Apprendre à simplifier des fractions, reconnaître des fractions équivalentes et utiliser les nombres premiers.
 Cours / Explication :
-
+ Ces pages présentent les méthodes pour simplifier une fraction en recherchant les facteurs communs entre le numérateur et le dénominateur. Les élèves apprennent à utiliser la décomposition en facteurs premiers pour simplifier des fractions et comparer des nombres rationnels.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 1 :
+ Type : questions flash
+ Consigne : répondre à des questions rapides sur les nombres premiers et les fractions équivalentes
+ Notions utilisées : nombres premiers, décomposition en facteurs premiers, fractions équivalentes, numérateur, dénominateur, simplification
+Exercice 2 :
+ Type : calcul
+ Consigne : compléter des égalités de fractions
+ Notions utilisées : fractions équivalentes, multiplication du numérateur et du dénominateur par un même nombre, quotient, écriture fractionnaire
+Exercice 3 :
+ Type : simplification
+ Consigne : écrire les fractions avec un dénominateur positif puis les simplifier
+ Notions utilisées : simplification de fractions, signe d’une fraction, numérateur, dénominateur, fraction irréductible
+Exercice 4 :
+ Type : comparaison
+ Consigne : repérer les nombres rationnels inférieurs ou supérieurs à 1
+ Notions utilisées : comparaison de fractions, nombre rationnel, numérateur, dénominateur, repérage par rapport à 1
+Exercice 5 :
+ Type : comparaison
+ Consigne : compléter avec le bon signe de comparaison
+ Notions utilisées : comparaison de nombres rationnels, fractions, symbole inférieur/supérieur/égalité, ordre
+Exercice 6 :
+ Type : application
+ Consigne : écrire des fractions équivalentes
+ Notions utilisées : fractions équivalentes, multiplication ou division du numérateur et du dénominateur, quotient, simplification
+Exercice 7 :
+ Type : simplification
+ Consigne : simplifier des fractions
+ Notions utilisées : simplification, facteurs communs, division, numérateur, dénominateur, fraction irréductible
+Exercice 8 :
+ Type : méthode
+ Consigne : identifier les nombres premiers utilisés dans une décomposition
+ Notions utilisées : nombres premiers, décomposition d’un entier, divisibilité, facteurs premiers
+Exercice 9 :
+ Type : calcul
+ Consigne : simplifier plusieurs fractions
+ Notions utilisées : simplification de fractions, diviseurs communs, quotient, fraction irréductible
+Exercice 10 :
+ Type : décomposition
+ Consigne : décomposer en facteurs premiers puis simplifier
+ Notions utilisées : décomposition en facteurs premiers, simplification, diviseurs, fractions irréductibles
+Exercice 11 :
+ Type : calcul
+ Consigne : simplifier des fractions en utilisant les critères de divisibilité
+ Notions utilisées : critères de divisibilité, simplification, nombres entiers, fractions, diviseurs communs
+Exercice 12 :
+ Type : raisonnement
+ Consigne : analyser des affirmations sur les nombres premiers
+ Notions utilisées : nombres premiers, raisonnement logique, divisibilité, décomposition
+Exercice 13 :
+ Type : identification
+ Consigne : retrouver des fractions équivalentes
+ Notions utilisées : fractions équivalentes, quotient, simplification, multiplication ou division par un même nombre
+Exercice 14 :
+ Type : classement
+ Consigne : classer des nombres rationnels
+ Notions utilisées : comparaison de fractions, ordre croissant/décroissant, nombre rationnel, écriture fractionnaire
+Exercice 15 :
+ Type : problème
+ Consigne : utiliser des fractions simplifiées dans une situation concrète
+ Notions utilisées : fractions, simplification, proportion, partage, raisonnement mathématique
+Exercice 16 :
+ Type : comparaison
+ Consigne : comparer plusieurs fractions
+ Notions utilisées : comparaison de fractions, dénominateur commun, ordre, écriture fractionnaire
+Exercice 17 :
+ Type : approximation
+ Consigne : comparer des valeurs approchées
+ Notions utilisées : approximation, nombre rationnel, comparaison, estimation
+Exercice 18 :
+ Type : recherche
+ Consigne : identifier tous les nombres premiers d’une liste
+ Notions utilisées : nombres premiers, divisibilité, critères de divisibilité, entiers naturels
+Exercice 19 :
+ Type : problème
+ Consigne : résoudre un problème utilisant les diviseurs communs
+ Notions utilisées : divisibilité, diviseurs communs, raisonnement logique, nombres entiers
+Exercice 20 :
+ Type : simplification
+ Consigne : simplifier une fraction en détaillant la méthode
+ Notions utilisées : simplification, décomposition, facteurs communs, quotient, fraction irréductible
+Exercice 21 :
+ Type : décomposition
+ Consigne : utiliser les facteurs premiers pour simplifier
+ Notions utilisées : décomposition en facteurs premiers, simplification, divisibilité, fractions
+Exercice 22 :
+ Type : problème
+ Consigne : résoudre un problème avec des fractions
+ Notions utilisées : fractions, proportion, simplification, raisonnement, écriture fractionnaire
+Compétences :
+reconnaître un nombre premier
+utiliser les critères de divisibilité
+décomposer un nombre en facteurs premiers
+simplifier une fraction
+reconnaître des fractions équivalentes
+comparer des nombres rationnels
+résoudre des problèmes utilisant les fractions

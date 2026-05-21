@@ -1,114 +1,35 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+102-103
 Objectif de la page :
-
+ Découvrir les expressions littérales, le développement, la factorisation et les égalités algébriques.
 Cours / Explication :
-
+ Ces pages introduisent les expressions littérales et montrent comment écrire des calculs avec des lettres, développer une expression, factoriser et tester des égalités.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Activité 1 : Utiliser une expression littérale
+ Type : découverte
+ Consigne : utiliser une formule de conversion entre degrés Celsius et Fahrenheit
+ Notions utilisées : expression littérale, substitution de valeurs, calcul numérique, formules, variables
+Activité 2 : Écrire un produit sous la forme d’une somme
+ Type : découverte / développement
+ Consigne : transformer une expression multiplicative en somme
+ Notions utilisées : distributivité, développement, expression littérale, multiplication algébrique, simplification
+Activité 3 : Écrire une somme sous la forme d’un produit
+ Type : découverte / factorisation
+ Consigne : transformer une somme en produit
+ Notions utilisées : factorisation, mise en facteur, distributivité, expressions littérales
+Activité 4 : Prouver ou réfuter une égalité entre deux expressions algébriques
+ Type : raisonnement
+ Consigne : tester et justifier des égalités entre expressions
+ Notions utilisées : égalité algébrique, calcul littéral, développement, simplification, preuve mathématique
+Compétences :
+utiliser une expression littérale
+développer une expression
+factoriser une expression
+tester une égalité algébrique
+raisonner et justifier

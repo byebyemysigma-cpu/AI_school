@@ -1,114 +1,55 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+182-183
+Objectif de la page :
+ Résoudre des problèmes variés en mobilisant statistiques et probabilités.
+Cours / Explication :
+ Ces pages permettent d’appliquer les notions du chapitre à des situations concrètes mêlant comparaisons statistiques, graphiques, probabilités et raisonnements géométriques.
+Exercices :
+Exercice 54 :
+ Type : statistiques sportives
+ Consigne : comparer des performances sportives en utilisant moyenne et médiane.
+ Notions utilisées : moyenne, médiane, comparaison de séries statistiques, interprétation
+Exercice 55 :
+ Type : lecture graphique
+ Consigne : analyser un graphique économique et interpréter les données présentées.
+ Notions utilisées : graphique, statistiques, lecture de données, comparaison
+Exercice 56 :
+ Type : contrôle qualité
+ Consigne : vérifier la conformité d’une production à partir de données statistiques.
+ Notions utilisées : moyenne, médiane, interprétation statistique, comparaison
+Exercice 57 :
+ Type : statistiques / médias
+ Consigne : interpréter un graphique comparatif sur l’écoute de la radio.
+ Notions utilisées : graphique en barres, lecture graphique, statistiques, comparaison
+Exercice 58 :
+ Type : statistiques / réseaux sociaux
+ Consigne : exploiter une infographie statistique pour répondre à des questions.
+ Notions utilisées : lecture de données, statistiques, proportions, comparaison
+Exercice 59 :
+ Type : probabilités
+ Consigne : étudier des probabilités à partir d’un tableau de caractéristiques physiques.
+ Notions utilisées : probabilités, tableau, cas favorables, cas possibles, interprétation
+Exercice 60 :
+ Type : probabilité géométrique
+ Consigne : calculer une probabilité à partir d’aires de figures géométriques.
+ Notions utilisées : aire, rectangle, triangle, probabilité géométrique, proportion
+Exercice 61 :
+ Type : loterie
+ Consigne : calculer des probabilités et analyser les chances de gain d’un jeu.
+ Notions utilisées : probabilités, événements, tableau, interprétation
+Exercice 62 :
+ Type : probabilité géométrique
+ Consigne : étudier un problème de franc-carreau avec une pièce et un quadrillage.
+ Notions utilisées : géométrie, aire, probabilité, proportion, raisonnement
+Compétences :
+comparer des séries statistiques
+lire et interpréter des graphiques
+calculer des probabilités simples
+utiliser une probabilité géométrique
+raisonner dans des situations concrètes

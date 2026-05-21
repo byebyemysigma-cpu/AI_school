@@ -1,114 +1,119 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+130-131
 Objectif de la page :
-
+ Résoudre une équation du premier degré.
 Cours / Explication :
-
+ Ces pages expliquent comment résoudre une équation en isolant progressivement l’inconnue. On apprend à effectuer les mêmes opérations dans les deux membres de l’équation pour conserver l’égalité.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 13 :
+ Type : questions flash
+ Consigne : résoudre rapidement des équations simples
+ Notions utilisées : équation, inconnue, solution, opérations inverses, vérification
+Exercice 14 :
+ Type : identification
+ Consigne : déterminer quelle valeur est solution d’une équation
+ Notions utilisées : substitution, égalité vraie ou fausse, solution d’équation
+Exercice 15 :
+ Type : vérification
+ Consigne : dire si des nombres sont solutions d’équations
+ Notions utilisées : équation, test de valeurs, inconnue, calcul numérique
+Exercice 16 :
+ Type : transformation
+ Consigne : indiquer quelle opération transforme une équation en une autre
+ Notions utilisées : transformations équivalentes, addition, soustraction, multiplication, division
+Exercice 17 :
+ Type : résolution
+ Consigne : résoudre des équations
+ Notions utilisées : équation du premier degré, isolement de l’inconnue, opérations inverses
+Exercice 18 :
+ Type : résolution
+ Consigne : résoudre plusieurs équations
+ Notions utilisées : inconnue, réduction, opérations sur les deux membres, vérification
+Exercice 19 :
+ Type : résolution
+ Consigne : résoudre des équations avec l’inconnue dans un membre
+ Notions utilisées : équation, calcul littéral, opérations inverses
+Exercice 20 :
+ Type : résolution
+ Consigne : résoudre des équations du premier degré
+ Notions utilisées : inconnue, coefficient, membre gauche, membre droit, solution
+Exercice 21 :
+ Type : test de solution
+ Consigne : trouver quelle valeur est solution d’une équation
+ Notions utilisées : substitution, vérification d’égalité, calcul numérique
+Exercice 22 :
+ Type : test de solution
+ Consigne : déterminer une solution parmi plusieurs valeurs proposées
+ Notions utilisées : équation, solution, vérification, égalité
+Exercice 23 :
+ Type : résolution
+ Consigne : résoudre des équations avec fractions
+ Notions utilisées : fractions, équations, opérations inverses, simplification
+Exercice 24 :
+ Type : identification
+ Consigne : associer des solutions à des équations
+ Notions utilisées : solution d’équation, substitution, vérification
+Exercice 25 :
+ Type : complétion
+ Consigne : compléter une équation pour qu’une valeur donnée soit solution
+ Notions utilisées : équation, inconnue, substitution, égalité
+Exercice 26 :
+ Type : méthode
+ Consigne : expliquer pourquoi deux équations ont les mêmes solutions
+ Notions utilisées : équations équivalentes, transformations, raisonnement algébrique
+Exercice 27 :
+ Type : correction d’erreur
+ Consigne : repérer et expliquer les erreurs dans une résolution
+ Notions utilisées : résolution d’équation, vérification, erreurs de calcul, raisonnement
+Exercice 28 :
+ Type : résolution
+ Consigne : résoudre des équations avec plusieurs étapes
+ Notions utilisées : équation du premier degré, réduction, opérations inverses, calcul littéral
+Exercice 29 :
+ Type : résolution
+ Consigne : résoudre des équations plus complexes
+ Notions utilisées : développement, réduction, inconnue, égalité
+Exercice 30 :
+ Type : résolution
+ Consigne : résoudre des équations avec parenthèses
+ Notions utilisées : distributivité, réduction, équation, solution
+Exercice 31 :
+ Type : comparaison
+ Consigne : déterminer quelles équations ont la même solution
+ Notions utilisées : résolution, comparaison de solutions, équations équivalentes
+Exercice 32 :
+ Type : correction d’erreur
+ Consigne : corriger une résolution fausse
+ Notions utilisées : erreurs algébriques, opérations sur égalité, vérification
+Exercice 33 :
+ Type : résolution
+ Consigne : résoudre des équations du premier degré
+ Notions utilisées : inconnue, opérations inverses, réduction, vérification
+Exercice 34 :
+ Type : résolution
+ Consigne : résoudre des équations avec fractions et parenthèses
+ Notions utilisées : fractions, équation, développement, simplification
+Exercice 35 :
+ Type : méthode
+ Consigne : résoudre une équation en détaillant les étapes
+ Notions utilisées : étapes de résolution, développement, réduction, isolement de l’inconnue
+Exercice 36 :
+ Type : résolution
+ Consigne : résoudre des équations variées
+ Notions utilisées : équations du premier degré, parenthèses, calcul littéral, solution
+Exercice 37 :
+ Type : top chrono
+ Consigne : résoudre rapidement plusieurs équations
+ Notions utilisées : rapidité de calcul, équations, opérations inverses, vérification
+Compétences :
+résoudre une équation du premier degré
+vérifier une solution
+reconnaître des équations équivalentes
+corriger une erreur de résolution
+utiliser les transformations d’égalité 

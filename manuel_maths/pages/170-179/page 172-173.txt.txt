@@ -1,114 +1,77 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+172-173
+Objectif de la page :
+ Comprendre les notions fondamentales du chapitre sur les statistiques et les probabilités.
+Cours / Explication :
+ Ces pages présentent les définitions essentielles sur les caractéristiques de position d’une série statistique, les représentations graphiques et le calcul de probabilités dans des situations simples.
 
-Objectif de la page 
+Exercices :
+Exercice 1
+ Type : cours
+ Consigne : comprendre comment calculer une moyenne dans une série statistique
+ Notions utilisées :
+moyenne
+somme des valeurs
+effectif total
+série statistique
+calcul statistique
 
-Cours  Explication 
+Exercice 2
+ Type : cours
+ Consigne : comprendre comment déterminer une médiane dans une série statistique
+ Notions utilisées :
+médiane
+classement des données
+valeur centrale
+effectif pair ou impair
 
-Exercices 
+Exercice 3
+ Type : cours
+ Consigne : lire et interpréter des données dans un tableau statistique
+ Notions utilisées :
+tableau statistique
+effectif
+lecture de données
+organisation des données
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 4
+ Type : cours
+ Consigne : interpréter des représentations graphiques statistiques
+ Notions utilisées :
+diagramme en barres
+diagramme circulaire
+représentation graphique
+lecture graphique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 5
+ Type : probabilités
+ Consigne : comprendre la notion de probabilité d’un événement
+ Notions utilisées :
+événement
+événement certain
+événement impossible
+probabilité
+valeur entre 0 et 1
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 6
+ Type : probabilités
+ Consigne : calculer une probabilité dans une situation d’équiprobabilité
+ Notions utilisées :
+équiprobabilité
+issues possibles
+cas favorables
+fraction
+probabilité simple
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Compétences :
+connaître le cours
+calculer moyenne et médiane
+lire un tableau
+lire un graphique
+calculer une probabilité simple

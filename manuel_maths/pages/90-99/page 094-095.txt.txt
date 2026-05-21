@@ -1,114 +1,47 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+94-95
 Objectif de la page :
-
+ Développer le raisonnement, la communication mathématique et la mobilisation des notions du chapitre dans des situations complexes.
 Cours / Explication :
-
+ Ces pages demandent de mobiliser les puissances, la notation scientifique, les conversions et les ordres de grandeur dans des problèmes plus ouverts.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 102 :
+ Type : communication / conversion numérique
+ Consigne : exploiter une capacité de stockage numérique et convertir les unités
+ Notions utilisées : puissances de 10, préfixes numériques (tera, giga, méga), conversions d’unités informatiques, écriture scientifique, proportionnalité
+Exercice 103 :
+ Type : raisonnement / très grands nombres
+ Consigne : comparer des nombres extrêmement grands et choisir la bonne écriture
+ Notions utilisées : puissances de 10, ordre de grandeur, comparaison de grands nombres, écriture exponentielle
+Exercice 104 :
+ Type : problème scientifique
+ Consigne : comparer des tailles microscopiques
+ Notions utilisées : notation scientifique, conversions d’unités, micromètres, nanomètres, comparaison de grandeurs
+Exercice 105 :
+ Type : raisonnement / numération
+ Consigne : travailler sur l’écriture binaire et les puissances
+ Notions utilisées : système binaire, puissances de 2, décomposition d’un nombre, numération, logique
+Exercice 106 :
+ Type : écologie / modélisation
+ Consigne : exploiter des données énergétiques réelles
+ Notions utilisées : puissances, conversions énergétiques, ordres de grandeur, modélisation, proportionnalité
+Exercice 107 :
+ Type : géométrie fractale / raisonnement
+ Consigne : observer et analyser une construction répétitive
+ Notions utilisées : suites géométriques, puissances, répétition d’un schéma, croissance exponentielle, logique
+Exercice 108 :
+ Type : calcul
+ Consigne : effectuer des calculs utilisant les propriétés des puissances
+ Notions utilisées : puissances, simplification, priorités opératoires, calcul algébrique
+Compétences :
+communiquer une démarche mathématique
+raisonner sur des grandeurs très grandes ou très petites
+utiliser les conversions scientifiques
+modéliser des situations réelles
+exploiter les propriétés des puissances

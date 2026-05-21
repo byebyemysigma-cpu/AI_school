@@ -1,114 +1,80 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+62-63
 Objectif de la page :
-
+ Apprendre à additionner et soustraire des nombres en écriture fractionnaire.
 Cours / Explication :
-
+ Ces pages expliquent comment additionner et soustraire des fractions ayant le même dénominateur ou nécessitant un dénominateur commun. Les élèves apprennent à conserver le dénominateur commun, à effectuer les opérations sur les numérateurs puis à simplifier le résultat.
 Exercices :
+Exercice 23 :
+ Type : observation
+ Consigne : interpréter une représentation graphique de fractions pour effectuer des calculs
+ Notions utilisées : fractions, représentation graphique, addition de fractions, soustraction de fractions, numérateur, dénominateur
+Exercice 24 :
+ Type : calcul
+ Consigne : effectuer des additions et soustractions de fractions
+ Notions utilisées : addition de fractions, soustraction de fractions, dénominateur commun, simplification, écriture fractionnaire
+Exercice 25 :
+ Type : calcul mental
+ Consigne : effectuer rapidement des opérations simples sur des fractions
+ Notions utilisées : calcul mental, fractions, addition, soustraction, simplification
+Exercice 26 :
+ Type : méthode
+ Consigne : déterminer un dénominateur commun avant d’effectuer les calculs
+ Notions utilisées : dénominateur commun, multiples, addition de fractions, soustraction de fractions
+Exercice 27 :
+ Type : calcul
+ Consigne : effectuer des additions de fractions
+ Notions utilisées : addition de fractions, dénominateur commun, simplification, numérateur, dénominateur
+Exercice 28 :
+ Type : calcul
+ Consigne : effectuer des soustractions de fractions
+ Notions utilisées : soustraction de fractions, dénominateur commun, simplification, écriture fractionnaire
+Exercice 29 :
+ Type : calcul
+ Consigne : effectuer des opérations sur plusieurs fractions
+ Notions utilisées : addition, soustraction, dénominateur commun, simplification, calcul fractionnaire
+Exercice 30 :
+ Type : vrai ou faux
+ Consigne : analyser des résultats de calculs avec fractions et justifier
+ Notions utilisées : addition de fractions, soustraction de fractions, raisonnement logique, vérification de calcul
+Exercice 31 :
+ Type : problème
+ Consigne : résoudre un problème utilisant l’addition de fractions
+ Notions utilisées : fractions, addition, proportion, raisonnement mathématique, situation concrète
+Exercice 32 :
+ Type : problème
+ Consigne : résoudre une situation concrète avec additions et soustractions de fractions
+ Notions utilisées : addition de fractions, soustraction de fractions, proportion, raisonnement
+Exercice 33 :
+ Type : calcul
+ Consigne : effectuer des additions avec fractions de même dénominateur
+ Notions utilisées : addition de fractions, même dénominateur, calcul fractionnaire, simplification
+Exercice 34 :
+ Type : calcul
+ Consigne : simplifier les résultats après les opérations
+ Notions utilisées : simplification de fractions, fraction irréductible, quotient, calcul fractionnaire
+Exercice 35 :
+ Type : comparaison
+ Consigne : comparer des résultats obtenus avec des fractions
+ Notions utilisées : comparaison de fractions, ordre, écriture fractionnaire, résultats de calcul
+Exercice 36 :
+ Type : raisonnement
+ Consigne : expliquer et vérifier une méthode de calcul avec fractions
+ Notions utilisées : méthode de calcul, addition, soustraction, raisonnement mathématique, vérification
+Exercice 37 :
+ Type : problème
+ Consigne : résoudre un problème nécessitant plusieurs opérations sur des fractions
+ Notions utilisées : fractions, addition, soustraction, proportion, raisonnement logique
+Compétences :
+additionner des fractions
+soustraire des fractions
+trouver un dénominateur commun
+simplifier un résultat
+résoudre des problèmes avec fractions
 
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :

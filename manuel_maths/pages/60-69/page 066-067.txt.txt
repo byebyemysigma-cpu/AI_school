@@ -1,114 +1,71 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+66-67
 Objectif de la page :
-
+ Apprendre à diviser des nombres en écriture fractionnaire.
 Cours / Explication :
-
+ Ces pages expliquent comment diviser une fraction par une autre en utilisant l’inverse. Les élèves apprennent à transformer une division en multiplication afin de simplifier les calculs.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 51 :
+ Type : observation
+ Consigne : observer une situation pour comprendre la division de fractions
+ Notions utilisées : division de fractions, inverse, écriture fractionnaire, raisonnement
+Exercice 52 :
+ Type : méthode
+ Consigne : identifier l’inverse d’un nombre
+ Notions utilisées : inverse, fraction, numérateur, dénominateur
+Exercice 53 :
+ Type : calcul
+ Consigne : déterminer des inverses
+ Notions utilisées : inverse, nombres rationnels, fractions
+Exercice 54 :
+ Type : calcul
+ Consigne : effectuer des divisions de fractions
+ Notions utilisées : division de fractions, multiplication par l’inverse, simplification, calcul fractionnaire
+Exercice 55 :
+ Type : calcul mental
+ Consigne : effectuer rapidement des divisions simples
+ Notions utilisées : calcul mental, division, inverse, fractions
+Exercice 56 :
+ Type : calcul
+ Consigne : appliquer la méthode de division de fractions
+ Notions utilisées : division de fractions, inverse, multiplication, simplification
+Exercice 57 :
+ Type : vrai ou faux
+ Consigne : analyser des affirmations sur les inverses et divisions
+ Notions utilisées : inverse, division, raisonnement logique, vérification de calcul
+Exercice 58 :
+ Type : problème
+ Consigne : résoudre un problème utilisant la division de fractions
+ Notions utilisées : division, fractions, proportion, situation concrète, raisonnement mathématique
+Exercice 59 :
+ Type : problème
+ Consigne : appliquer la division dans une situation concrète
+ Notions utilisées : fractions, division, multiplication par l’inverse, raisonnement
+Exercice 60 :
+ Type : questions flash
+ Consigne : vérifier les connaissances sur les inverses
+ Notions utilisées : inverse, écriture fractionnaire, nombres rationnels, raisonnement
+Exercice 61 :
+ Type : application
+ Consigne : déterminer l’inverse de plusieurs nombres
+ Notions utilisées : inverse, fractions, quotient, nombres rationnels
+Exercice 62 :
+ Type : calcul
+ Consigne : effectuer des divisions de fractions
+ Notions utilisées : division de fractions, multiplication par l’inverse, simplification, fraction irréductible
+Exercice 63 :
+ Type : calcul
+ Consigne : résoudre des calculs avec divisions fractionnaires
+ Notions utilisées : division, fractions, inverse, calcul fractionnaire
+Compétences :
+comprendre la notion d’inverse
+diviser des fractions
+transformer une division en multiplication
+simplifier un résultat
+résoudre des problèmes avec fractions

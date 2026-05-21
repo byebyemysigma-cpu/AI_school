@@ -1,114 +1,110 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+180 à 181
+Objectif de la séquence :
+ Réviser l’ensemble du chapitre à travers des exercices de synthèse sur statistiques et probabilités.
+Cours / Explication :
+ Cette double page permet de vérifier la maîtrise des notions de moyenne, médiane, lecture de tableaux statistiques, lecture de graphiques et probabilités simples.
 
-Objectif de la page 
+Exercices :
+Exercice 41
+ Type : statistiques
+ Consigne : calculer la masse moyenne des œufs obtenus puis déterminer à partir de quelle masse un œuf change de catégorie.
+ Notions utilisées :
+moyenne
+série statistique
+interprétation
 
-Cours  Explication 
+Exercice 42
+ Type : températures
+ Consigne : calculer la médiane puis la moyenne des températures relevées dans plusieurs villes.
+ Notions utilisées :
+moyenne
+médiane
+classement de données
 
-Exercices 
+Exercice 43
+ Type : tableau d’effectifs
+ Consigne : calculer la moyenne et la médiane d’une série statistique donnée sous forme de tableau.
+ Notions utilisées :
+effectifs
+moyenne pondérée
+médiane
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 44
+ Type : dés / statistiques
+ Consigne : comparer les résultats de Nassim et Jennie en utilisant la médiane des points obtenus.
+ Notions utilisées :
+médiane
+comparaison
+série statistique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 45
+ Type : lecture graphique
+ Consigne : analyser un graphique représentant les dépenses mensuelles d’une famille pour déterminer maximum, moyenne et médiane.
+ Notions utilisées :
+graphique en barres
+moyenne
+médiane
+lecture graphique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 46
+ Type : statistiques
+ Consigne : exploiter les réponses d’élèves sur le nombre de SMS envoyés quotidiennement et interpréter les résultats.
+ Notions utilisées :
+moyenne
+effectifs
+interprétation
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 47
+ Type : sécurité routière
+ Consigne : analyser un tableau de vitesses automobiles et répondre à des questions d’interprétation statistique.
+ Notions utilisées :
+tableau statistique
+lecture de données
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 48
+ Type : diagramme circulaire
+ Consigne : utiliser un diagramme de répartition des élèves d’un collège pour répondre aux questions.
+ Notions utilisées :
+proportions
+diagramme circulaire
+lecture graphique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 49
+ Type : statistiques linguistiques
+ Consigne : lire un graphique sur les langues parlées en école maternelle et analyser les données.
+ Notions utilisées :
+statistiques
+graphique
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 50
+ Type : probabilités
+ Consigne : calculer des probabilités simples de tirage dans un sac contenant plusieurs boules.
+ Notions utilisées :
+probabilités
+cas favorables
+cas possibles
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 51
+ Type : probabilités
+ Consigne : comparer plusieurs événements probabilistes à partir de valeurs données.
+ Notions utilisées :
+événements
+probabilités
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Exercice 52
+ Type : nombres et probabilités
+ Consigne : calculer les probabilités d’obtenir un nombre pair, impair, multiple ou premier.
+ Notions utilisées :
+probabilités
+divisibilité
+nombres premiers

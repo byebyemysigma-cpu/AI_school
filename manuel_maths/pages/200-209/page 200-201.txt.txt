@@ -1,114 +1,79 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+200-201
+Objectif de la page :
+ Réviser l’ensemble du chapitre sur les translations et les triangles égaux.
+Cours / Explication :
+ Cette double page permet de vérifier si les notions du chapitre sont acquises à travers des questions rapides, des exercices de raisonnement et des applications directes.
+Exercices :
+Exercice 26 : Je fais le point sur mon cours
+ Type : quiz de connaissances
+ Consigne : compléter un tableau sur les propriétés des translations, les images de figures et les transformations géométriques.
+ Notions utilisées : translation, image d’une figure, symétrie, propriétés géométriques
+Exercice 27 : Observation de figures
+ Type : reconnaissance de transformation
+ Consigne : observer deux motos et déterminer si l’une est l’image de l’autre par translation.
+ Notions utilisées : translation, observation, conservation de l’orientation
+Exercice 28 : Figures sur quadrillage
+ Type : analyse géométrique
+ Consigne : identifier quelles figures sont images les unes des autres par translation.
+ Notions utilisées : translation, quadrillage, repérage spatial
+Exercice 29 : Mesure d’angle
+ Type : calcul géométrique
+ Consigne : déterminer la mesure d’un angle à partir d’une figure.
+ Notions utilisées : angles, propriétés géométriques
+Exercice 30 : Calcul d’angle
+ Type : raisonnement
+ Consigne : calculer la mesure d’un angle dans une figure géométrique.
+ Notions utilisées : angles, déduction
+Exercice 31 : Transformer une figure
+ Type : construction
+ Consigne : identifier des triangles images les uns des autres par translation.
+ Notions utilisées : translation, triangles, quadrillage
+Exercice 32 : Compléter des propriétés
+ Type : cours
+ Consigne : compléter des phrases sur les propriétés des translations.
+ Notions utilisées : vocabulaire géométrique, translation
+Exercice 33 : Figures déduites par translation
+ Type : observation
+ Consigne : déterminer quelles figures peuvent être obtenues par translation.
+ Notions utilisées : translation, orientation
+Exercice 34 : Image d’une figure
+ Type : construction
+ Consigne : identifier les invariants d’une figure transformée par translation.
+ Notions utilisées : translation, longueurs, parallélisme
+Exercice 35 : Reproduction sur quadrillage
+ Type : géométrie
+ Consigne : reproduire une figure puis construire son image par translation.
+ Notions utilisées : translation, quadrillage
+Exercice 36 : Triangles égaux
+ Type : démonstration
+ Consigne : montrer que deux triangles sont égaux.
+ Notions utilisées : triangles égaux, propriétés d’égalité
+Exercice 37 : Raisonnement géométrique
+ Type : justification
+ Consigne : analyser une affirmation sur des triangles égaux.
+ Notions utilisées : angles, triangles égaux
+Exercice 38 : Démonstration
+ Type : géométrie
+ Consigne : démontrer qu’un triangle est rectangle.
+ Notions utilisées : triangles, angles, démonstration
+Exercice 39 : Comparaison de triangles
+ Type : analyse
+ Consigne : déterminer si deux triangles sont égaux.
+ Notions utilisées : triangles égaux, comparaison
+Exercice 40 : Les maths autour de moi
+ Type : modélisation artistique
+ Consigne : observer un motif décoratif, repérer les triangles égaux et reproduire un pavage.
+ Notions utilisées : triangles égaux, translation, pavage, géométrie
+Compétences :
+réviser le chapitre
+reconnaître une translation
+utiliser les propriétés géométriques
+démontrer
+raisonner sur des figures

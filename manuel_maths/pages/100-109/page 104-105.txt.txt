@@ -1,114 +1,29 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+104-105
 Objectif de la page :
-
+ Comprendre les bases du calcul littéral.
 Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+ Ces pages présentent les expressions littérales, la distributivité, le développement, la factorisation, la réduction d’expressions et l’égalité entre expressions algébriques.
+Cours :
+Partie 1 : Expressions littérales
+ Notions utilisées : lettres représentant des nombres, calcul de valeur d’une expression, substitution, priorités opératoires
+Partie 2 : Distributivité de la multiplication par rapport à l’addition et la soustraction
+ Notions utilisées : distributivité, développement d’une expression, produit d’une somme, simplification algébrique
+Partie 3 : Factorisation
+ Notions utilisées : facteur commun, transformation somme → produit, distributivité
+Partie 4 : Réduction d’expression littérale
+ Notions utilisées : regroupement de termes semblables, simplification d’écriture, calcul algébrique
+Partie 5 : Égalité d’expressions littérales
+ Notions utilisées : expressions équivalentes, développement, simplification, contre-exemple, démonstration
+Compétences :
+calculer une expression littérale
+développer
+factoriser
+réduire
+comparer des expressions

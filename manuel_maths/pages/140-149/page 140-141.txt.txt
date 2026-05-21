@@ -1,114 +1,67 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+140-141
+Objectif de la page :
+ Utiliser les équations pour résoudre des problèmes variés.
+Cours / Explication :
+ Ces pages permettent de réinvestir les équations dans des situations de géométrie, d’âges, de jeux logiques, d’énigmes et de devoirs maison.
+Exercices :
+Exercice 114 :
+ Type : géométrie
+ Consigne : résoudre un problème de pelouse avec une largeur inconnue
+ Notions utilisées : équation, inconnue, rectangle, aire, périmètre, expression littérale
+Exercice 115 :
+ Type : volume
+ Consigne : déterminer une dimension à partir du volume d’un cône
+ Notions utilisées : volume, cône, rayon, diamètre, équation, formule géométrique
+Exercice 116 :
+ Type : géométrie
+ Consigne : placer un point pour que deux aires soient égales
+ Notions utilisées : aire, triangle, rectangle, équation, égalité d’aires
+Exercice 117 :
+ Type : problème d’âge
+ Consigne : retrouver l’âge d’un cousin à partir d’une phrase
+ Notions utilisées : âge, inconnue, équation, passé, raisonnement
+Exercice 118 :
+ Type : problème en anglais
+ Consigne : résoudre un problème d’âges avec Mike et sa famille
+ Notions utilisées : équation, âge, traduction, comparaison, raisonnement
+Exercice 119 :
+ Type : géométrie
+ Consigne : montrer qu’un quadrilatère possède deux angles de même mesure
+ Notions utilisées : angles, quadrilatère, expressions littérales, équation, démonstration
+Exercice 120 :
+ Type : jeu logique
+ Consigne : retrouver la valeur de symboles dans une grille
+ Notions utilisées : inconnues, équations simples, substitution, logique
+Exercice 121 :
+ Type : jeu mathématique
+ Consigne : résoudre une pyramide numérique
+ Notions utilisées : équation, somme, inconnue, calcul mental, raisonnement
+Exercice 122 :
+ Type : défi
+ Consigne : résoudre une énigme numérique
+ Notions utilisées : équation, logique, déduction, inconnue, raisonnement
+Exercice 123 :
+ Type : énigme historique
+ Consigne : retrouver l’âge de Diophante à partir d’un texte
+ Notions utilisées : fractions, âge, équation, modélisation, calcul littéral
+Exercice 124 :
+ Type : devoir maison
+ Consigne : résoudre un problème de pénalités dans un jeu de football
+ Notions utilisées : score, pénalité, équation, inconnue, calcul
+Exercice 125 :
+ Type : devoir maison / géométrie
+ Consigne : calculer des aires et démontrer une relation
+ Notions utilisées : triangle rectangle, aire, carré, équation, démonstration
+Compétences :
+résoudre une équation
+mettre un problème en équation
+utiliser les équations en géométrie
+raisonner à partir d’indices
+interpréter une solution

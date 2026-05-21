@@ -1,115 +1,34 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
-s
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Translation
+Pages :
+186-187
+Objectif de la page :
+ Découvrir la translation comme transformation géométrique.
+Cours / Explication :
+ Ces pages introduisent la translation, ses propriétés et ses effets sur les figures géométriques.
+Exercices :
+Exercice 74 :
+ Type : découverte géométrique
+ Consigne : observer et comprendre le déplacement d’une figure par translation.
+ Notions utilisées : translation, déplacement, conservation des formes, géométrie plane
+Exercice 75 :
+ Type : géométrie
+ Consigne : observer les propriétés conservées lors d’une translation.
+ Notions utilisées : longueurs, angles, conservation, translation, figures géométriques
+Exercice 76 :
+ Type : construction géométrique
+ Consigne : construire une figure image d’une translation.
+ Notions utilisées : translation, construction géométrique, parallélogramme, repérage
+Exercice 77 :
+ Type : comparaison géométrique
+ Consigne : comparer des triangles obtenus par translation.
+ Notions utilisées : isométrie, conservation des longueurs, translation, géométrie
+Compétences :
+comprendre une translation
+identifier ses propriétés
+construire une image par translation
+comparer des figures géométriques

@@ -1,114 +1,91 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+156-157
+Objectif de la page :
+ Manipuler des pourcentages pour résoudre des problèmes.
+Cours / Explication :
+ Ces pages expliquent comment calculer une proportion, une augmentation, une réduction ou une valeur à partir d’un pourcentage.
+Exercices :
+Exercice 40 :
+ Type : questions flash
+ Consigne : calculer rapidement des pourcentages simples
+ Notions utilisées : pourcentage, proportion, calcul mental, valeur partielle, valeur totale
+Exercice 41 :
+ Type : problème concret
+ Consigne : calculer une quantité de lapins blancs dans un élevage
+ Notions utilisées : pourcentage, proportion, quantité totale, calcul de valeur
+Exercice 42 :
+ Type : pourcentage / raisonnement
+ Consigne : vérifier une affirmation concernant un pourcentage obtenu à une élection
+ Notions utilisées : pourcentage, proportion, vote, valeur totale, vérification
+Exercice 43 :
+ Type : graphique
+ Consigne : lire un graphique sur les retards de bus et répondre à une question
+ Notions utilisées : pourcentage, diagramme circulaire, lecture graphique, proportion
+Exercice 44 :
+ Type : réduction
+ Consigne : compléter un tableau de prix après une réduction
+ Notions utilisées : pourcentage de réduction, prix initial, prix final, coefficient multiplicateur
+Exercice 45 :
+ Type : évolution de population
+ Consigne : calculer une population après une augmentation en pourcentage
+ Notions utilisées : augmentation, pourcentage, population, coefficient multiplicateur
+Exercice 46 :
+ Type : nutrition
+ Consigne : calculer des masses de nutriments dans un fromage
+ Notions utilisées : pourcentage, masse, proportion, calcul de quantité
+Exercice 47 :
+ Type : problème concret
+ Consigne : calculer un nombre d’ouvrages selon des pourcentages
+ Notions utilisées : pourcentage, total, romans, mangas, proportion
+Exercice 48 :
+ Type : écologie
+ Consigne : calculer un pourcentage de surface boisée et une surface à planter
+ Notions utilisées : pourcentage, aire, proportion, surface, augmentation
+Exercice 49 :
+ Type : transport
+ Consigne : calculer une répartition de passagers selon des pourcentages
+ Notions utilisées : pourcentage, total, répartition, proportion
+Exercice 50 :
+ Type : comparaison de prix
+ Consigne : comparer le prix d’un lot avec le prix d’articles achetés séparément
+ Notions utilisées : pourcentage, réduction, prix, comparaison, calcul de coût
+Exercice 51 :
+ Type : économie d’énergie
+ Consigne : calculer une économie réalisée avec une chaudière
+ Notions utilisées : pourcentage, réduction de consommation, coût, économie
+Exercice 52 :
+ Type : statistiques
+ Consigne : calculer un nombre de femmes de moins de 40 ans dans une entreprise
+ Notions utilisées : pourcentage, effectif, proportion, intersection de données
+Exercice 53 :
+ Type : réduction / prix
+ Consigne : calculer le nouveau prix d’un article soldé
+ Notions utilisées : pourcentage de réduction, prix initial, prix final, coefficient multiplicateur
+Exercice 54 :
+ Type : statistiques de classe
+ Consigne : calculer des proportions de filles portant des lunettes
+ Notions utilisées : pourcentage, proportion, effectif, comparaison
+Exercice 55 :
+ Type : recette
+ Consigne : calculer la proportion restante d’une préparation
+ Notions utilisées : pourcentage, recette, proportion restante, masse ou quantité
+Exercice 56 :
+ Type : statistiques sportives
+ Consigne : calculer des pourcentages de réussite dans un classement
+ Notions utilisées : pourcentage, classement, effectif, comparaison
+Exercice 57 :
+ Type : top chrono
+ Consigne : interpréter un diagramme sur la production d’électricité
+ Notions utilisées : pourcentage, diagramme circulaire, énergie, répartition, calcul de part
+Compétences :
+calculer un pourcentage
+appliquer une réduction ou une augmentation
+lire un diagramme
+résoudre des problèmes concrets avec des pourcentages
+comparer des proportions

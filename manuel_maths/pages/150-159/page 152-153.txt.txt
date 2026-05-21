@@ -1,114 +1,50 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+152-153
+Objectif de la page :
+ Caractériser graphiquement la proportionnalité.
+Cours / Explication :
+ Ces pages expliquent qu’une situation de proportionnalité est représentée par des points alignés avec l’origine du repère.
+Exercices :
+Exercice 17 :
+ Type : questions flash
+ Consigne : observer des graphiques et dire lesquels représentent une situation de proportionnalité
+ Notions utilisées : graphique, proportionnalité, droite passant par l’origine, repère
+Exercice 18 :
+ Type : graphique
+ Consigne : dire si chaque graphique représente une situation proportionnelle
+ Notions utilisées : lecture graphique, alignement des points, origine du repère, proportionnalité
+Exercice 19 :
+ Type : problème concret
+ Consigne : étudier la relation entre vitesse du moteur et vitesse des roues d’une voiture
+ Notions utilisées : graphique, vitesse, proportionnalité, lecture de points, interprétation
+Exercice 20 :
+ Type : problème écologique
+ Consigne : représenter graphiquement la quantité d’eau perdue par un robinet qui fuit
+ Notions utilisées : proportionnalité, graphique, débit, temps, quantité d’eau
+Exercice 21 :
+ Type : graphique / problème concret
+ Consigne : déterminer si le prix d’un lapin en chocolat est proportionnel à sa masse
+ Notions utilisées : graphique, prix, masse, proportionnalité, lecture de données
+Exercice 22 :
+ Type : graphique
+ Consigne : supprimer le moins de points possible pour obtenir une situation de proportionnalité
+ Notions utilisées : proportionnalité graphique, points alignés, origine, repère
+Exercice 23 :
+ Type : problème économique
+ Consigne : analyser un graphique lié au nombre d’utilisateurs d’une application
+ Notions utilisées : graphique, proportionnalité, nombre d’utilisateurs, lecture de données, interprétation
+Exercice 24 :
+ Type : top chrono
+ Consigne : représenter un salaire en fonction de ventes et dire s’il y a proportionnalité
+ Notions utilisées : graphique, salaire, ventes, proportionnalité, repère
+Compétences :
+reconnaître une situation proportionnelle sur un graphique
+lire des données graphiques
+utiliser l’alignement avec l’origine
+interpréter un graphique dans une situation concrète

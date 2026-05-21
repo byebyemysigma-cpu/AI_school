@@ -1,114 +1,39 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+206-207
+Objectif de la page :
+ Appliquer la géométrie dans des contextes créatifs, ludiques et concrets.
+Cours / Explication :
+ Cette double page propose des défis, jeux et applications artistiques.
+Exercices :
+Exercice 68 : Mathartistique
+ Observer une œuvre d’Escher et analyser les transformations utilisées.
+Exercice 69 : Frise triangulaire
+ Étudier ou compléter un programme Scratch créant une frise géométrique.
+Exercice 70 : Un bonhomme de neige
+ Démontrer une égalité géométrique.
+Exercice 71 : Flag
+ Reproduire une figure sur quadrillage puis appliquer des translations.
+Exercice 72 : Je fais ma story
+ Observer un pavage hexagonal et identifier les translations.
+Exercice 73 : Jeu mathématique
+ Défi avec des allumettes pour former plusieurs triangles.
+Exercice 74 : Défi
+ Reproduire un bonhomme de neige géométrique et appliquer des translations.
+Exercice 75 : Énigme
+ Résoudre un problème logique de déplacements successifs.
+Exercice 76 : Devoir à la maison
+ Analyser un pavage et reproduire le motif par transformations.
+Exercice 77 : Étude de deux triangles
+ Analyser une figure, démontrer des égalités puis effectuer des translations.
+Compétences :
+appliquer la géométrie à des situations originales
+raisonner
+programmer
+résoudre des énigmes
+manipuler les translations

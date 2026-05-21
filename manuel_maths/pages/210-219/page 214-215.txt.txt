@@ -1,114 +1,30 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+214-215
+Objectif de la page :
+ Apprendre le cours sur le théorème de Pythagore.
+Cours / Explication :
+ Cette double page présente les définitions, propriétés et méthodes à connaître sur le théorème de Pythagore et sa réciproque.
+Exercices / Contenu :
+Partie 1 : Caractériser un triangle rectangle par l’égalité de Pythagore
+ Contenu : définition de l’hypoténuse, égalité de Pythagore, exemples expliqués.
+Partie 2 : Calculer la longueur d’un côté d’un triangle rectangle
+ Contenu : méthode pas à pas pour calculer une longueur inconnue.
+Partie 3 : Démontrer qu’un triangle est rectangle ou n’est pas rectangle
+ Contenu : réciproque du théorème de Pythagore et contre-exemple.
+Notions utilisées :
+hypoténuse
+triangle rectangle
+carré d’un nombre
+théorème de Pythagore
+réciproque
+Compétences :
+apprendre le cours
+connaître les propriétés
+comprendre les démonstrations
+utiliser les méthodes

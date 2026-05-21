@@ -1,114 +1,42 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Page :
+101
 Objectif de la page :
-
+ Découvrir le nouveau chapitre consacré au calcul littéral.
 Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+ Cette page introduit le calcul littéral, c’est-à-dire l’utilisation de lettres pour représenter des nombres, écrire des expressions et généraliser des calculs.
+Compétences :
+découvrir les objectifs du chapitre
+comprendre le rôle des expressions littérales
+préparer l’étude de la distributivité et des égalités algébriques
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Page :
+100
 Objectif de la page :
-
+ Réinvestir les notions de puissances dans des tâches complexes et problèmes ouverts.
 Cours / Explication :
-
+ Cette page propose des problèmes complexes mobilisant les puissances, les changements d’échelle et le raisonnement mathématique.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Tâche complexe 1 : Nanotechnologie
+ Type : problème scientifique
+ Consigne : comparer différentes tailles d’objets technologiques et vérifier une affirmation sur la miniaturisation
+ Notions utilisées : puissances de 10, conversions de longueurs, nanomètres, comparaison d’ordres de grandeur, proportionnalité, raisonnement scientifique
+Tâche complexe 2 : Les problèmes DUDU
+ Type : problème ouvert / raisonnement
+ Consigne : résoudre un problème de progression numérique sur un échiquier
+ Notions utilisées : suites géométriques, puissances, doublement successif, croissance exponentielle, logique mathématique
+Compétences :
+mobiliser les notions du chapitre
+raisonner sur des ordres de grandeur
+résoudre un problème complexe
+justifier une démarche

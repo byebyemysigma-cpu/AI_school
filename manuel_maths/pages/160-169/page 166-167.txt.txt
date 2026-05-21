@@ -1,114 +1,35 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+166-167
+Objectif de la page :
+ Utiliser des outils numériques pour traiter des situations de proportionnalité.
+Cours / Explication :
+ Ces pages proposent des activités avec tableur ou algorithme pour calculer des pourcentages, des coûts de voyage, des vitesses moyennes et construire des figures proportionnelles.
+Exercices :
+Activité 1 :
+ Type : tableur / pourcentage
+ Consigne : utiliser un tableur pour calculer des pourcentages lors d’élections municipales
+ Notions utilisées : pourcentage, effectif total, tableau, vote, formule de tableur
+Activité 2 :
+ Type : tableur / voyage
+ Consigne : calculer le prix de revient d’un voyage selon plusieurs options de trajet
+ Notions utilisées : proportionnalité, consommation, coût, distance, carburant, péage, tableur
+Activité 3 :
+ Type : tableur / vitesse
+ Consigne : calculer des vitesses moyennes à partir de records du monde
+ Notions utilisées : vitesse moyenne, distance, temps, conversion, formule, tableur
+Activité 4 :
+ Type : algorithmique / géométrie
+ Consigne : construire des triangles proportionnels avec un programme
+ Notions utilisées : proportionnalité, agrandissement, coefficient, triangle, algorithme
+Compétences :
+utiliser un tableur
+calculer des pourcentages
+automatiser des calculs de proportionnalité
+calculer une vitesse moyenne
+utiliser un coefficient d’agrandissement

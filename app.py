@@ -114,7 +114,8 @@ button:hover {{
 
 <div class="topbar">
     <h2>IA School</h2>
-    <p>créé par wo • Assistant </p>
+    <p>créé par 我 • Assistant • Atlas
+    version: 1.70.3 </p>
 </div>
 
 <div class="main">

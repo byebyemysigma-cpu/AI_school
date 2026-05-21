@@ -1,114 +1,48 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+2
+Titre du chapitre :
+Nombres en écriture fractionnaire
+Pages :
+68-69
 Objectif de la page :
-
+ Réviser et mobiliser toutes les notions du chapitre.
 Cours / Explication :
-
+ Ces pages permettent de réutiliser toutes les méthodes vues dans le chapitre : simplification, addition, soustraction, multiplication et division de fractions.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 64 :
+ Type : révision
+ Consigne : simplifier des fractions
+ Notions utilisées : simplification, fractions équivalentes, décomposition en facteurs premiers, fraction irréductible
+Exercice 65 :
+ Type : calcul
+ Consigne : effectuer des additions et soustractions de fractions
+ Notions utilisées : addition de fractions, soustraction de fractions, dénominateur commun, simplification
+Exercice 66 :
+ Type : calcul
+ Consigne : effectuer des multiplications de fractions
+ Notions utilisées : multiplication de fractions, produit des numérateurs, produit des dénominateurs, simplification
+Exercice 67 :
+ Type : calcul
+ Consigne : effectuer des divisions de fractions
+ Notions utilisées : division de fractions, inverse, multiplication par l’inverse, simplification
+Exercice 68 :
+ Type : problème
+ Consigne : résoudre un problème mélangeant plusieurs opérations sur fractions
+ Notions utilisées : fractions, addition, soustraction, multiplication, division, raisonnement mathématique
+Exercice 69 :
+ Type : raisonnement
+ Consigne : justifier une méthode ou un résultat
+ Notions utilisées : raisonnement logique, fractions, méthode de calcul, vérification
+Exercice 70 :
+ Type : problème
+ Consigne : appliquer les notions du chapitre dans une situation concrète
+ Notions utilisées : fractions, proportion, calcul fractionnaire, résolution de problème
+Compétences :
+simplifier des fractions
+additionner et soustraire des fractions
+multiplier des fractions
+diviser des fractions
+choisir la bonne méthode selon le calcul
+résoudre des problèmes complexes

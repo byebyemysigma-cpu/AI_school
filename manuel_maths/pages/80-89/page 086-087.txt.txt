@@ -1,114 +1,95 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+86-87
 Objectif de la page :
-
+ Utiliser et calculer avec les puissances de 10.
 Cours / Explication :
-
+ Ces pages apprennent à manipuler les puissances de 10, à convertir entre écriture décimale et notation exponentielle et à utiliser ces notions dans des situations concrètes.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 20 :
+ Type : questions flash
+ Consigne : reconnaître des puissances de 10
+ Notions utilisées : puissances de 10, exposant, écriture exponentielle, écriture décimale
+Exercice 21 :
+ Type : écriture mathématique
+ Consigne : écrire des nombres sous forme de puissance de 10
+ Notions utilisées : puissances de 10, écriture exponentielle, nombres décimaux, zéros
+Exercice 22 :
+ Type : écriture mathématique
+ Consigne : écrire de petits nombres avec puissances de 10
+ Notions utilisées : puissances négatives, écriture décimale, inverse, exposant négatif
+Exercice 23 :
+ Type : association
+ Consigne : relier écritures décimales et puissances
+ Notions utilisées : puissances de 10, correspondances numériques, écriture exponentielle
+Exercice 24 :
+ Type : calcul
+ Consigne : écrire chaque produit sous forme d’une puissance de 10
+ Notions utilisées : produit de puissances, puissances de 10, exposants, simplification
+Exercice 25 :
+ Type : calcul
+ Consigne : écrire chaque quotient sous forme d’une puissance de 10
+ Notions utilisées : quotient de puissances, puissances de 10, exposants, simplification
+Exercice 26 :
+ Type : calcul
+ Consigne : compléter des écritures avec puissances de 10
+ Notions utilisées : puissances de 10, égalités numériques, exposants, conversions
+Exercice 27 :
+ Type : écriture mathématique
+ Consigne : écrire des nombres sous forme de puissance de 10
+ Notions utilisées : écriture exponentielle, puissances, nombres décimaux, conversion
+Exercice 28 :
+ Type : écriture mathématique
+ Consigne : convertir entre écriture décimale et puissance de 10
+ Notions utilisées : conversion numérique, puissances, notation exponentielle
+Exercice 29 :
+ Type : calculatrice
+ Consigne : calculer puis classer des puissances de 10
+ Notions utilisées : puissances de 10, calcul numérique, ordre croissant, comparaison
+Exercice 30 :
+ Type : problème scientifique
+ Consigne : modéliser un nombre de molécules
+ Notions utilisées : puissances de 10, très grands nombres, ordre de grandeur, modélisation
+Exercice 31 :
+ Type : problème concret
+ Consigne : calculer une capacité de stockage
+ Notions utilisées : préfixes numériques, puissances de 10, conversion, unités numériques
+Exercice 32 :
+ Type : calcul
+ Consigne : compléter des égalités avec préfixes et puissances
+ Notions utilisées : puissances de 10, unités, préfixes, conversion
+Exercice 33 :
+ Type : problème scientifique
+ Consigne : calculer des dimensions microscopiques
+ Notions utilisées : puissances de 10, conversion d’unités, grossissement, longueur, échelle
+Exercice 34 :
+ Type : calculatrice
+ Consigne : écrire et classer des expressions avec puissances de 10
+ Notions utilisées : puissances, calcul numérique, comparaison, exposants
+Exercice 35 :
+ Type : problème concret
+ Consigne : estimer le volume d’eau des océans
+ Notions utilisées : puissances de 10, estimation, volume, ordre de grandeur
+Exercice 36 :
+ Type : problème scientifique
+ Consigne : utiliser les préfixes usuels
+ Notions utilisées : micro, nano, milli, puissances de 10, conversion
+Exercice 37 :
+ Type : problème écologique
+ Consigne : calculer une production d’énergie
+ Notions utilisées : puissances de 10, conversion énergétique, ordre de grandeur, multiplication
+Exercice 38 :
+ Type : top chrono
+ Consigne : résoudre rapidement des problèmes avec puissances de 10
+ Notions utilisées : puissances, raisonnement rapide, estimation, calcul mental
+Compétences :
+utiliser les puissances de 10
+convertir des écritures numériques
+manipuler les exposants
+résoudre des problèmes scientifiques
+estimer des ordres de grandeur

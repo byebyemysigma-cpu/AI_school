@@ -1,114 +1,35 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+98-99
 Objectif de la page :
-
+ Utiliser les outils numériques pour explorer les puissances et les suites.
 Cours / Explication :
-
+ Ces pages utilisent calculatrice, tableur et algorithmique pour manipuler les puissances.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Activité 1 : Puissance sur calculatrice et sur tableur
+ Type : activité numérique
+ Consigne : utiliser calculatrice et tableur pour calculer des puissances
+ Notions utilisées : puissances, calcul numérique, tableur, écriture exponentielle, automatisation de calculs
+Activité 2 : Des étages carrés
+ Type : activité numérique / suite
+ Consigne : modéliser une croissance géométrique
+ Notions utilisées : suites numériques, puissances, croissance exponentielle, tableur, modélisation
+Activité 3 : Langage binaire des ordinateurs
+ Type : activité informatique
+ Consigne : manipuler l’écriture binaire et les conversions
+ Notions utilisées : système binaire, puissances de 2, numération, décomposition d’entiers
+Activité 4 : Puissances par algorithme
+ Type : algorithmique
+ Consigne : construire un programme calculant des puissances
+ Notions utilisées : algorithme, répétition, puissances, automatisation, logique informatique
+Compétences :
+utiliser des outils numériques
+automatiser des calculs
+modéliser une croissance
+comprendre l’écriture binaire
+programmer un calcul

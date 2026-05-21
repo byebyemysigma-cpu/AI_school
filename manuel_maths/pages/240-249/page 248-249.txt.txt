@@ -1,114 +1,76 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+248–249
+Je développe mes compétences / J’utilise mes compétences
 
-Objectif de la page 
+J’apprends à raisonner
+Exercice 66
+ Jean et Chloé proposent deux raisonnements différents.
+ Question :
+ qui a raison ? Justifier.
 
-Cours  Explication 
+Exercice 67
+ Problème géométrique :
+ résoudre en vérifiant si les conditions du théorème sont réunies.
 
-Exercices 
+Exercice 68
+ Calculer AC dans une figure complexe.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 69
+ Calculer FG.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+J’apprends à communiquer
+Exercice 70
+ Analyser un raisonnement :
+vérifier utilisation du théorème
+identifier conclusion correcte ou erreur.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 71
+ Relier points forts et faibles de réponses d’élèves.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 72
+ Même objectif :
+ repérer raisonnement correct ou incorrect.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 73
+ Analyser application incorrecte du théorème de Thalès.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+J’utilise mes compétences
+Exercice 74 – Les Dalton
+ À partir d’une illustration :
+ mesurer puis comparer tailles des Dalton.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 75 – Tour de Pise
+ Problème :
+ déterminer si une affirmation sur la hauteur apparente est correcte.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 76 – Éclipse totale
+ Données astronomiques :
+Terre-Lune
+Terre-Soleil
+diamètre Lune
+Calculer rayon du Soleil.
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 77 – Agrandissement / réduction
+ Pantographe :
+ déterminer position d’un point pour réduction à 25%.
+
+Exercice 78 – Ça trompe !
+ Construction géométrique :
+construire figure
+placer points
+démontrer alignement / non-alignement
+
+Compétences travaillées
+raisonnement mathématique
+esprit critique
+communication
+modélisation
+transfert des connaissances
 
 
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 

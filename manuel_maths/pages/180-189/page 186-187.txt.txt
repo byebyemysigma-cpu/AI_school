@@ -1,114 +1,63 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+184-185
+Objectif de la page :
+ Développer les compétences de représentation statistique et de raisonnement probabiliste.
+Cours / Explication :
+ Ces pages permettent de construire des diagrammes, interpréter des données statistiques et comparer différentes situations probabilistes.
+Exercices :
+Exercice 63 :
+ Type : représentation graphique
+ Consigne : construire un diagramme en barres à partir de données météorologiques.
+ Notions utilisées : diagramme en barres, tableau de données, représentation statistique, lecture de données
+Exercice 64 :
+ Type : argumentation statistique
+ Consigne : justifier une affirmation à partir d’un diagramme circulaire.
+ Notions utilisées : diagramme circulaire, proportions, argumentation, lecture graphique
+Exercice 65 :
+ Type : construction graphique
+ Consigne : construire un diagramme circulaire à partir d’effectifs donnés.
+ Notions utilisées : effectifs, proportions, angles, diagramme circulaire, représentation graphique
+Exercice 66 :
+ Type : comparaison statistique
+ Consigne : interpréter et comparer des données statistiques issues d’un graphique.
+ Notions utilisées : statistiques, lecture graphique, comparaison, interprétation
+Exercice 67 :
+ Type : probabilités
+ Consigne : calculer une probabilité dans une situation de jeu.
+ Notions utilisées : probabilité simple, événements, expérience aléatoire, équiprobabilité
+Exercice 68 :
+ Type : statistiques santé
+ Consigne : analyser un diagramme circulaire représentant des temps d’activité physique.
+ Notions utilisées : proportions, pourcentages, diagramme circulaire, lecture graphique, interprétation
+Exercice 69 :
+ Type : données démographiques
+ Consigne : comparer des données statistiques entre plusieurs pays.
+ Notions utilisées : tableau statistique, comparaison, lecture de données, interprétation
+Exercice 70 :
+ Type : probabilités
+ Consigne : interpréter le fonctionnement d’un jeu probabiliste.
+ Notions utilisées : probabilités, événements, expérience aléatoire, raisonnement logique
+Exercice 71 :
+ Type : stratégie probabiliste
+ Consigne : comparer deux stratégies de jeu pour déterminer la plus avantageuse.
+ Notions utilisées : probabilités, comparaison d’événements, stratégie, raisonnement
+Exercice 72 :
+ Type : dés / probabilités
+ Consigne : comparer deux jeux utilisant des dés.
+ Notions utilisées : somme, produit, probabilités, équiprobabilité, comparaison
+Exercice 73 :
+ Type : probabilités / raisonnement
+ Consigne : déterminer une quantité inconnue à partir d’une probabilité donnée.
+ Notions utilisées : probabilité, fraction, équation simple, raisonnement logique
+Compétences :
+construire un diagramme
+lire et interpréter des statistiques
+comparer des probabilités
+développer un raisonnement logique
+justifier une réponse

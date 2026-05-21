@@ -1,114 +1,43 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+8
+Titre du chapitre :
+Géométrie plane
+Pages :
+204-205
+Objectif de la page :
+ Développer les compétences de raisonnement, représentation et démonstration.
+Cours / Explication :
+ Cette double page mélange raisonnement, constructions et démonstrations plus structurées.
+Exercices :
+Activité 56 : J’apprends à raisonner
+ Montrer, à partir d’un losange, pourquoi certains triangles sont égaux en utilisant les propriétés des diagonales.
+Activité 57 : Je me lance
+ Utiliser des alignements et des translations pour compléter une figure géométrique.
+Activité 58 : Justifier
+ Montrer pourquoi deux triangles sont égaux.
+Activité 59 : J’apprends à représenter
+ Construire un parallélogramme à partir d’une translation.
+Exercice 60
+ Reproduire une figure sur quadrillage et effectuer une translation.
+Exercice 61
+ Même principe avec une autre figure à transformer.
+Exercice 62
+ Nouvelle construction par translation sur quadrillage.
+Exercice 63 : Frise de triangles égaux
+ Identifier quadrilatères et triangles égaux dans une frise.
+Exercice 64 : Étoiles filantes
+ Créer ou analyser un programme Scratch reproduisant un motif géométrique.
+Exercice 65
+ Observer un pavage et identifier les transformations utilisées.
+Exercice 66 : Le chiffre répété
+ Repérer translations et symétries dans des motifs numériques.
+Exercice 67 : Démontrer à l’aide d’un diagramme
+ Rédiger une démonstration sur des triangles égaux.
+Compétences :
+démontrer rigoureusement
+représenter des figures
+utiliser les transformations
+programmer un motif
+analyser une figure

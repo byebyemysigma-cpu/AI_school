@@ -1,114 +1,31 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Pages :
+142-143
+Objectif de la page :
+ Utiliser un logiciel pour résoudre des équations.
+Cours / Explication :
+ Ces pages proposent des activités numériques avec tableur et algorithme pour tester des valeurs, résoudre des équations et encadrer une solution.
+Exercices :
+Activité 1 :
+ Type : tableur
+ Consigne : résoudre un problème de bassin bordé de gazon
+ Notions utilisées : équation, aire, rectangle, tableur, inconnue, encadrement
+Activité 2 :
+ Type : solveur numérique
+ Consigne : utiliser un outil pour résoudre des équations
+ Notions utilisées : équation du premier degré, inconnue, solution, outil numérique, vérification
+Activité 3 :
+ Type : algorithme
+ Consigne : construire un programme pour résoudre une équation
+ Notions utilisées : algorithme, variable, test de valeurs, équation, résolution
+Compétences :
+utiliser un tableur
+tester des valeurs
+résoudre une équation avec un logiciel
+encadrer une solution
+utiliser un algorithme

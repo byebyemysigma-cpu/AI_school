@@ -1,114 +1,45 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Pages :
+226-227
+Objectif de la page :
+ Développer les compétences de communication, raisonnement et calcul.
+Cours / Explication :
+ Double page de compétences transversales utilisant le théorème de Pythagore.
+Exercices :
+J’apprends à communiquer
+Exercice 78
+ Décrire une expression mathématique.
+Exercice 79
+ Traduire une phrase mathématique.
+Exercice 80
+ Associer expressions et phrases.
+J’apprends à raisonner
+Exercice 81
+ Calculer l’aire d’un triangle.
+Exercice 82
+ Calculer l’aire d’un triangle rectangle.
+Exercice 83
+ Calculer l’aire d’un triangle isocèle.
+Exercice 84
+ Calculer l’aire d’un triangle équilatéral.
+Exercice 85
+ Calculer l’aire d’un losange.
+J’utilise mes compétences
+Exercice 86
+ Saut à ski.
+Exercice 87
+ Comparer deux pentes.
+Exercice 88
+ Table de chevet.
+Exercice 89
+ Course d’orientation.
+Exercice 90
+ Jeu de cubes.
+Compétences :
+communiquer
+raisonner
+modéliser
+résoudre

@@ -1,114 +1,36 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+82-83
 Objectif de la page :
-
+ Apprendre les définitions et propriétés fondamentales sur les puissances.
 Cours / Explication :
-
+ Ces pages présentent les règles essentielles des puissances : puissance entière d’un nombre relatif, puissances de 10 positives et négatives, préfixes liés aux puissances et notation scientifique.
 Exercices :
+Cours 1 :
+ Type : cours
+ Consigne : comprendre la définition d’une puissance entière
+ Notions utilisées : puissance, exposant, base, multiplication répétée, nombre relatif, conventions d’écriture
+Cours 2 :
+ Type : cours
+ Consigne : utiliser les puissances de 10
+ Notions utilisées : puissances positives, puissances négatives, écriture décimale, zéros, inverse, notation exponentielle
+Cours 3 :
+ Type : cours
+ Consigne : comprendre la notation scientifique d’un nombre
+ Notions utilisées : notation scientifique, coefficient décimal, puissance de 10, ordre de grandeur, écriture normalisée
+Applications :
+ Type : application du cours
+ Consigne : observer des exemples concrets liés aux unités et aux très petites / grandes quantités
+ Notions utilisées : préfixes métriques, puissances de 10, unités, conversion, écriture scientifique
+Compétences :
+définir une puissance
+utiliser un exposant
+écrire avec des puissances de 10
+convertir un nombre en notation scientifique
+comprendre les ordres de grandeur
 
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :

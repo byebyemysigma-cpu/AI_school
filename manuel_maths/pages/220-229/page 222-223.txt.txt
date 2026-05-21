@@ -1,114 +1,53 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+9
+Titre du chapitre :
+Théorème de Pythagore
+Pages :
+222-223
+Objectif de la page :
+ Faire le bilan du chapitre.
+Cours / Explication :
+ Cette double page regroupe révision, synthèse et exercices de vérification.
+Exercices :
+Je fais le point sur mon cours
+ Révision des propriétés du chapitre.
+Objectif 1 : Je caractérise un triangle rectangle par l’égalité de Pythagore
+Exercice 50
+ Écrire l’égalité de Pythagore.
+Exercice 51
+ Associer égalités et triangles.
+Exercice 52
+ Compléter tableau et schémas.
+Objectif 2 : Je calcule la longueur d’un côté d’un triangle rectangle
+Exercice 53
+ Compléter égalités numériques.
+Exercice 54
+ Calculatrice et valeurs approchées.
+Exercice 55
+ Calculer longueurs manquantes.
+Exercice 56
+ Triangles rectangles et longueurs exactes.
+Exercice 57
+ Problème d’échelle.
+Exercice 58
+ Calcul de distance.
+Objectif 3 : Je démontre qu’un triangle est rectangle ou non
+Exercice 59
+ Trouver l’intrus.
+Exercice 60
+ Démontrer qu’un triangle est rectangle.
+Exercice 61
+ Démontrer qu’un triangle ne l’est pas.
+Exercice 62
+ Application concrète.
+Exercice 63
+ Programme de construction.
+Exercice 64
+ Quadrilatère et diagonales.
+Compétences :
+réviser
+appliquer tout le chapitre
+calculer
+démontrer

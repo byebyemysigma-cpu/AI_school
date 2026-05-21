@@ -1,114 +1,95 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+3
+Titre du chapitre :
+Puissances
+Pages :
+88-89
 Objectif de la page :
-
+ Apprendre à utiliser la notation scientifique.
 Cours / Explication :
-
+ Ces pages expliquent comment écrire un nombre en notation scientifique et comment utiliser cette écriture pour comparer, calculer et résoudre des problèmes avec de très grands ou très petits nombres.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 39 :
+ Type : questions flash
+ Consigne : écrire des nombres en notation scientifique
+ Notions utilisées : notation scientifique, coefficient décimal, puissances de 10, écriture normalisée
+Exercice 40 :
+ Type : écriture mathématique
+ Consigne : convertir des écritures décimales en notation scientifique
+ Notions utilisées : notation scientifique, écriture décimale, conversion, exposant
+Exercice 41 :
+ Type : écriture mathématique
+ Consigne : écrire des nombres donnés en notation scientifique
+ Notions utilisées : très grands nombres, puissances de 10, coefficient entre 1 et 10
+Exercice 42 :
+ Type : écriture mathématique
+ Consigne : écrire de petits nombres en notation scientifique
+ Notions utilisées : très petits nombres, puissances négatives, écriture scientifique
+Exercice 43 :
+ Type : écriture mathématique
+ Consigne : convertir des nombres en notation scientifique
+ Notions utilisées : écriture scientifique, conversion numérique, exposants
+Exercice 44 :
+ Type : problème concret
+ Consigne : écrire des masses ou dimensions en notation scientifique
+ Notions utilisées : notation scientifique, unités, conversion, très grands nombres
+Exercice 45 :
+ Type : écriture scientifique
+ Consigne : exprimer des longueurs en notation scientifique
+ Notions utilisées : unités de mesure, conversion, notation scientifique
+Exercice 46 :
+ Type : calcul
+ Consigne : effectuer des calculs et écrire le résultat en notation scientifique
+ Notions utilisées : multiplication, division, puissances de 10, notation scientifique, simplification
+Exercice 47 :
+ Type : écriture scientifique
+ Consigne : écrire des nombres en notation scientifique
+ Notions utilisées : conversion, écriture scientifique, puissances
+Exercice 48 :
+ Type : calcul
+ Consigne : effectuer des calculs puis écrire le résultat en notation scientifique
+ Notions utilisées : calcul numérique, puissances de 10, écriture scientifique
+Exercice 49 :
+ Type : classement
+ Consigne : comparer et classer des dimensions astronomiques
+ Notions utilisées : notation scientifique, comparaison, ordre croissant, astronomie
+Exercice 50 :
+ Type : problème concret
+ Consigne : estimer un nombre très grand en notation scientifique
+ Notions utilisées : estimation, puissances de 10, très grands nombres, modélisation
+Exercice 51 :
+ Type : problème scientifique
+ Consigne : comparer capacités informatiques
+ Notions utilisées : notation scientifique, puissances, ordre de grandeur, technologie
+Exercice 52 :
+ Type : écriture scientifique
+ Consigne : écrire des nombres en notation scientifique
+ Notions utilisées : coefficient décimal, puissances de 10, conversion
+Exercice 53 :
+ Type : calcul
+ Consigne : effectuer des calculs avec notation scientifique
+ Notions utilisées : multiplication scientifique, division scientifique, exposants, simplification
+Exercice 54 :
+ Type : problème concret
+ Consigne : estimer une quantité mécanique
+ Notions utilisées : vitesse, durée, estimation, notation scientifique
+Exercice 55 :
+ Type : problème biologique
+ Consigne : estimer un nombre de cycles respiratoires
+ Notions utilisées : estimation, multiplication, notation scientifique, ordre de grandeur
+Exercice 56 :
+ Type : problème concret
+ Consigne : comparer des dimensions physiques
+ Notions utilisées : unités, conversion, notation scientifique, comparaison
+Exercice 57 :
+ Type : top chrono
+ Consigne : résoudre rapidement un problème d’échelle
+ Notions utilisées : proportion, ordre de grandeur, puissances, modélisation
+Compétences :
+écrire un nombre en notation scientifique
+convertir une écriture numérique
+calculer avec la notation scientifique
+comparer des grandeurs
+résoudre des problèmes avec de très grands nombres

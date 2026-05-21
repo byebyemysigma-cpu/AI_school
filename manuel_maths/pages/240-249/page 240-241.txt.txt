@@ -1,114 +1,67 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+10
+Titre du chapitre :
+Théorème de Thalès et cosinus
+Pages :
+240–241
+Objectif 2 : Je démontre que des droites sont ou ne sont pas parallèles
+Je comprends
+Méthode guidée :
+ Dans deux figures, on vérifie si les points appartiennent aux bons côtés puis on compare les rapports de longueurs :
+si les rapports sont égaux → on applique la réciproque du théorème de Thalès → droites parallèles
+sinon → elles ne sont pas parallèles.
 
-Objectif de la page 
+Je m’échauffe
+Question flash 14
+ Calcul mental pour dire si des égalités de fractions sont vraies ou fausses.
+Question flash 15
+ Pour chaque figure :
+ tester des rapports pour savoir si les droites rouges sont parallèles.
+Question flash 16
+ Dire si des droites rouges sont parallèles ou non et justifier avec le bon théorème.
 
-Cours  Explication 
+Je m’entraîne 1
+Exercice 17
+ Figure avec longueurs IJ, JL, UJ…
+ Déterminer si les droites (OQ) et (LU) sont parallèles en comparant les rapports.
+Exercice 18
+ Figure sur quadrillage.
+ Déterminer si les droites (DE) et (AC) sont parallèles.
+Exercice 19
+ Triangle BKD rectangle en K.
+ Tester si le triangle DBG est rectangle en utilisant Pythagore.
+Exercice 20
+ Construire un triangle ABC.
+ Placer points D et E.
+ Montrer que certaines droites sont parallèles.
+Exercice 21
+ Parallélogramme KLMJ.
+ Comparer longueurs et déterminer si (AB) et (CD) sont parallèles.
 
-Exercices 
+Je m’entraîne 2
+Exercice 22
+ Grande pyramide géométrique.
+ Comparer rapports pour répondre :
+(FG) et (AB) sont-elles parallèles ?
+(GH) et (BD) sont-elles parallèles ?
+Exercice 23 – Les maths autour de moi
+ Étagères :
+ Vérifier avec mesures si les étagères sont parallèles.
+Exercice 24
+ Construction avec points M et N placés sur [AB] et [AC].
+construire figure avec conditions donnant parallélisme
+construire autre figure où conditions ne donnent pas parallélisme
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Top chrono 25
+Deux figures faites à main levée :
+dire si (BE) et (CD) sont parallèles
+dire si (GI) et (HJ) sont parallèles
+reconstruire en vraie grandeur
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Compétences travaillées
+appliquer la réciproque du théorème de Thalès
+comparer des rapports
+justifier un parallélisme
+construire une figure

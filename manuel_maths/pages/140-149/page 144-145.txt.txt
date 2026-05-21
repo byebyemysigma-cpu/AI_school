@@ -1,114 +1,49 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Page :
+145
+Objectif de la page :
+ Découvrir le chapitre sur la proportionnalité.
+Cours / Explication :
+ Cette page introduit la proportionnalité, les tableaux proportionnels, les graphiques, les échelles et les pourcentages.
+Exercices :
+Exercice d’introduction :
+ Type : découverte
+ Consigne : observer le thème du chapitre et les objectifs à venir
+ Notions utilisées : proportionnalité, grandeurs proportionnelles, tableaux, graphiques, pourcentages
+Compétences :
+découvrir la proportionnalité
+reconnaître une situation proportionnelle
+utiliser des pourcentages
+résoudre des problèmes de grandeurs proportionnelles
+Manuel :
+Myriade Maths 4e
+Chapitre :
+5
+Titre du chapitre :
+Équations
+Page :
+144
+Objectif de la page :
+ Résoudre des tâches complexes avec des équations.
+Cours / Explication :
+ Cette page permet de réutiliser les équations pour résoudre des problèmes ouverts, en organisant les informations et en construisant une ou plusieurs égalités.
+Exercices :
+Exercice 1 :
+ Type : tâche complexe
+ Consigne : retrouver des prix oubliés dans une librairie
+ Notions utilisées : équations, prix, achats, inconnues, mise en équation, raisonnement
+Exercice 2 :
+ Type : problème DUDU
+ Consigne : résoudre un problème de questionnaire à partir d’informations données
+ Notions utilisées : équation, logique, score, inconnue, modélisation
+Compétences :
+résoudre une tâche complexe
+choisir une inconnue
+organiser les informations
+construire une équation
+justifier une réponse

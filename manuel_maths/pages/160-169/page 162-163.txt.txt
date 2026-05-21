@@ -1,114 +1,59 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Manuel :
+Myriade Maths 4e
+Chapitre :
+6
+Titre du chapitre :
+Proportionnalité
+Pages :
+162-163
+Objectif de la page :
+ Développer ses compétences en utilisant la proportionnalité dans des situations de représentation, de modélisation, de sciences physiques et de lecture graphique.
+Cours / Explication :
+ Ces pages permettent d’utiliser les notions de proportionnalité dans des situations variées : plans à l’échelle, temps de trajet, dosage, loi d’Ohm, aires et distances de freinage.
+Exercices :
+Exercice 89 :
+ Type : représentation / échelle
+ Consigne : dessiner le plan d’une chambre rectangulaire à une échelle donnée
+ Notions utilisées : échelle, proportionnalité, longueur réelle, longueur sur plan, conversion
+Exercice 90 :
+ Type : plan / échelle
+ Consigne : lire un plan d’appartement et utiliser l’échelle pour retrouver des dimensions
+ Notions utilisées : échelle, plan, distance réelle, distance représentée, proportionnalité
+Exercice 91 :
+ Type : représentation
+ Consigne : dessiner le plan d’une salle de classe à une échelle donnée
+ Notions utilisées : échelle, proportionnalité, plan, conversion de longueurs
+Exercice 92 :
+ Type : problème concret
+ Consigne : retrouver les dimensions d’un terrain à partir d’une aire et d’une largeur donnée
+ Notions utilisées : aire, rectangle, proportionnalité, longueur, largeur, modélisation
+Exercice 93 :
+ Type : modélisation
+ Consigne : estimer un temps de course à partir d’une situation proportionnelle
+ Notions utilisées : temps, distance, vitesse, proportionnalité, estimation
+Exercice 94 :
+ Type : problème de trajet
+ Consigne : utiliser des informations de distance et de temps pour estimer une heure d’arrivée
+ Notions utilisées : distance, temps, vitesse moyenne, proportionnalité, trajet
+Exercice 95 :
+ Type : recette / dosage
+ Consigne : calculer une quantité de caramel nécessaire pour une recette
+ Notions utilisées : proportionnalité, masse, recette, quantité, produit en croix
+Exercice 96 :
+ Type : sciences physiques
+ Consigne : utiliser la loi d’Ohm pour calculer des grandeurs électriques
+ Notions utilisées : proportionnalité, tension, intensité, résistance, formule, loi d’Ohm
+Exercice 97 :
+ Type : géométrie / démonstration
+ Consigne : étudier une figure rectangulaire et justifier une propriété d’aire
+ Notions utilisées : aire, rectangle, largeur, longueur, proportionnalité, tableau de valeurs
+Exercice 98 :
+ Type : graphique / sécurité routière
+ Consigne : comparer distance de réaction, distance de freinage et vitesse à partir de graphiques
+ Notions utilisées : lecture graphique, vitesse, distance, proportionnalité, interprétation de courbes
+Compétences :
+utiliser une échelle
+lire et construire un plan
+modéliser une situation proportionnelle
+exploiter une formule scientifique
+interpréter un graphique

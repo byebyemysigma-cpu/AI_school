@@ -1,228 +1,125 @@
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
+Manuel :
+Myriade Maths 4e
+Chapitre :
+7
+Titre du chapitre :
+Statistiques et probabilités
+Pages :
+174-175
+Objectif de la page :
+ Calculer et interpréter les caractéristiques de position d’une série statistique.
+Cours / Explication :
+ Ces pages permettent de travailler la moyenne et la médiane dans des situations numériques, des tableaux et des graphiques.
 
-Objectif de la page 
+Exercices :
+Exercice 1
+ Type : calcul statistique
+ Consigne : calculer la moyenne d’une série statistique simple
+ Notions utilisées :
+moyenne
+addition
+division
+série statistique
 
-Cours  Explication 
+Exercice 2
+ Type : calcul statistique
+ Consigne : déterminer la médiane d’une série statistique
+ Notions utilisées :
+médiane
+classement croissant
+valeur centrale
 
-Exercices 
+Exercice 3
+ Type : calcul statistique
+ Consigne : calculer moyenne et médiane d’une série de données
+ Notions utilisées :
+moyenne
+médiane
+série statistique
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 4
+ Type : raisonnement
+ Consigne : retrouver des valeurs à partir d’informations statistiques
+ Notions utilisées :
+moyenne
+médiane
+logique
+raisonnement
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 5
+ Type : statistiques
+ Consigne : analyser des données numériques issues d’une situation concrète
+ Notions utilisées :
+moyenne
+interprétation
+comparaison de données
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 6
+ Type : statistiques
+ Consigne : étudier une série de températures
+ Notions utilisées :
+moyenne
+médiane
+série statistique
+interprétation
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 7
+ Type : jeu
+ Consigne : comparer des scores dans une activité de fléchettes
+ Notions utilisées :
+moyenne
+médiane
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 8
+ Type : statistiques
+ Consigne : analyser le temps consacré à une activité sportive
+ Notions utilisées :
+moyenne
+médiane
+effectif
+série statistique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 9
+ Type : situation concrète
+ Consigne : interpréter les gains d’un jeu
+ Notions utilisées :
+statistiques
+moyenne
+médiane
+interprétation
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 10
+ Type : lecture graphique
+ Consigne : déterminer une médiane à partir d’un diagramme
+ Notions utilisées :
+diagramme en barres
+médiane
+lecture graphique
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 11
+ Type : écologie
+ Consigne : analyser des masses de déchets collectés
+ Notions utilisées :
+moyenne
+médiane
+statistiques
+comparaison
 
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
+Exercice 12
+ Type : tableau statistique
+ Consigne : calculer un prix moyen à partir de plusieurs valeurs
+ Notions utilisées :
+moyenne pondérée
+tableau
+effectif
+calcul statistique
 
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-
-Manuel  Myriade Maths 4e
-Chapitre  
-Titre du chapitre  
-Page  
-
-Objectif de la page 
-
-Cours  Explication 
-
-Exercices 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-Exercice X 
-Type 
-Consigne 
-Notions utilisées 
-
-competences 
+Exercice 13
+ Type : top chrono
+ Consigne : interpréter des ventes à partir d’un graphique
+ Notions utilisées :
+médiane
+lecture graphique
+comparaison statistique

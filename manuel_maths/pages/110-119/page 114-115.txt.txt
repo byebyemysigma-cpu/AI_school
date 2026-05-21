@@ -1,114 +1,47 @@
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
+Manuel :
+Myriade Maths 4e
+Chapitre :
+4
+Titre du chapitre :
+Calcul littéral
+Pages :
+114-115
 Objectif de la page :
-
+ Utiliser le calcul littéral dans des problèmes concrets et développer le raisonnement mathématique.
 Cours / Explication :
-
+ Ces pages permettent d’appliquer les expressions littérales à des situations variées : géométrie, modélisation, démonstration et logique.
 Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-
-Manuel : Myriade Maths 4e
-Chapitre : 
-Titre du chapitre : 
-Page : 
-
-Objectif de la page :
-
-Cours / Explication :
-
-Exercices :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-Exercice X :
-Type :
-Consigne :
-Notions utilisées :
-
-competences :
+Exercice 40 :
+ Type : géométrie
+ Consigne : exprimer des longueurs ou périmètres à l’aide d’expressions littérales
+ Notions utilisées : expression littérale, géométrie, périmètre, variables, modélisation
+Exercice 41 :
+ Type : géométrie
+ Consigne : écrire une aire sous forme littérale
+ Notions utilisées : aire, expression algébrique, variables, produit, modélisation géométrique
+Exercice 42 :
+ Type : développement
+ Consigne : développer des expressions issues de situations géométriques
+ Notions utilisées : distributivité, développement, géométrie, calcul littéral
+Exercice 43 :
+ Type : factorisation
+ Consigne : factoriser des expressions issues de calculs géométriques
+ Notions utilisées : facteur commun, factorisation, distributivité, simplification
+Exercice 44 :
+ Type : raisonnement
+ Consigne : démontrer une propriété à partir d’expressions littérales
+ Notions utilisées : démonstration, égalité algébrique, développement, raisonnement logique
+Exercice 45 :
+ Type : problème
+ Consigne : modéliser une situation réelle avec une expression littérale
+ Notions utilisées : modélisation, expression algébrique, variables, calcul littéral
+Exercice 46 :
+ Type : problème complexe
+ Consigne : résoudre un problème utilisant plusieurs notions
+ Notions utilisées : calcul littéral, modélisation, développement, factorisation, raisonnement
+Compétences :
+modéliser géométriquement
+écrire une expression littérale
+développer
+factoriser
+démontrer une propriété
