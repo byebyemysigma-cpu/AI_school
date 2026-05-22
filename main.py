@@ -9,7 +9,7 @@ import pytesseract
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DOSSIER = os.path.join(BASE_DIR, "manuel_maths", "pages")
-pytesseract.pytesseract.tesseract_cmd = r"C:\Tesseract"
+
 
 
 
